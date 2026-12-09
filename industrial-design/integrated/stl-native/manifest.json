@@ -1,0 +1,56 @@
+[
+  {
+    "name": "base",
+    "material": "PETG",
+    "quantity": 1,
+    "finish": "porcelain"
+  },
+  {
+    "name": "middle_link",
+    "material": "PETG",
+    "quantity": 1,
+    "finish": "porcelain"
+  },
+  {
+    "name": "top_link",
+    "material": "PETG",
+    "quantity": 1,
+    "finish": "porcelain"
+  },
+  {
+    "name": "hip_lid",
+    "material": "PETG",
+    "quantity": 1,
+    "finish": "porcelain"
+  },
+  {
+    "name": "knee_lid",
+    "material": "PETG",
+    "quantity": 1,
+    "finish": "porcelain"
+  },
+  {
+    "name": "hip_blue_cap",
+    "material": "PETG",
+    "quantity": 1,
+    "finish": "cobalt"
+  },
+  {
+    "name": "knee_blue_cap",
+    "material": "PETG",
+    "quantity": 1,
+    "finish": "cobalt"
+  },
+  {
+    "name": "sole",
+    "material": "TPU",
+    "quantity": 1,
+    "finish": "graphite"
+  },
+  {
+    "name": "tip_tread",
+    "material": "TPU",
+    "quantity": 1,
+    "finish": "graphite"
+  }
+]

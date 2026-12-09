@@ -1,0 +1,33 @@
+{
+  "model": "simulation/integrated/train.xml",
+  "backend": "mjlab",
+  "device": "cpu",
+  "envs": 40,
+  "iterations": 32,
+  "rollout": 48,
+  "episode_steps": 140,
+  "epochs": 3,
+  "minibatches": 4,
+  "initial_std": 0.21,
+  "hidden": 64,
+  "lr": 0.00014,
+  "seed": 137,
+  "save_every": 4,
+  "threads": 6,
+  "output": "runs/integrated/mjlab-cpu",
+  "init_actor": "runs/orthogonal/robust/actor_0010.npz",
+  "teacher": "dual",
+  "generate_demos": null,
+  "demos": null,
+  "bc_steps": 700,
+  "bc_weight": 0.3,
+  "model_sha256": "dd15f334ed5263cb14e9e915e4d46def3d6e64a3a4c2f4c3d36fbba38e8a0efe",
+  "init_actor_sha256": "92cd328e4dd71de61379ef2e6044eabf3def4dd9c457e05cc6691a501398044e",
+  "packages": {
+    "torch": "2.15.0",
+    "mujoco": "3.11.0",
+    "mjlab": "1.6.1",
+    "mujoco-warp": "3.11.0",
+    "warp-lang": "1.14.0"
+  }
+}

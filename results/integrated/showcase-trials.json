@@ -1,0 +1,59 @@
+{
+  "engine": "PyBullet",
+  "controller": "mjlab PPO 策略",
+  "policy_sha256": "e1ff2fc0a336d5f28aedd8bdb02f1efaac99e8ff968089d442182c30d6b06524",
+  "physics_model_sha256": "c8e8cd39bd3b7d8d90aff2defdd38ea869b9335dc079c0f84b0fd36734d80725",
+  "evaluation_sha256": "2eef628edb3a3d22b13dd551fcd2f605e4f7257d401fdf14f8e9cb16532542ec",
+  "selection": "Successful episode closest to median fall-to-held time for each push direction; tie broken by smallest seed. If none succeed, show the middle seed.",
+  "summary": "四向受推 31/32 达标   ·   地面起身 32/32",
+  "cases": [
+    {
+      "direction": "front",
+      "seed": 53002,
+      "trace": "traces/policy-push_front-53002.npz",
+      "outcome": "pass",
+      "fall_s": 1.1400000000000001,
+      "completed_hold_s": 2.92,
+      "trace_sha256": "21a6df4c78b7317c5586a6073ff7af94b001d1dd0e16999367ebf38680088cf6",
+      "successful_trials": 8,
+      "total_trials": 8,
+      "median_recovery_s": 1.7799999999999998
+    },
+    {
+      "direction": "back",
+      "seed": 53002,
+      "trace": "traces/policy-push_back-53002.npz",
+      "outcome": "pass",
+      "fall_s": 1.1400000000000001,
+      "completed_hold_s": 3.1,
+      "trace_sha256": "3a4ee6a30faad25f6b3489cb070042ff9bef30d33bef04cde04798f414f0f02e",
+      "successful_trials": 8,
+      "total_trials": 8,
+      "median_recovery_s": 1.94
+    },
+    {
+      "direction": "left",
+      "seed": 53001,
+      "trace": "traces/policy-push_left-53001.npz",
+      "outcome": "pass",
+      "fall_s": 1.1400000000000001,
+      "completed_hold_s": 4.48,
+      "trace_sha256": "b1f66718978d858b15f1072c467f2a57406fb793ed16ce9a58688b35e4fa1204",
+      "successful_trials": 8,
+      "total_trials": 8,
+      "median_recovery_s": 3.33
+    },
+    {
+      "direction": "right",
+      "seed": 53006,
+      "trace": "traces/policy-push_right-53006.npz",
+      "outcome": "pass",
+      "fall_s": 1.1400000000000001,
+      "completed_hold_s": 3.86,
+      "trace_sha256": "74b81a73a9828909142a760ac774714b84c761b30d0567ee55a8cf1e56b886d3",
+      "successful_trials": 7,
+      "total_trials": 8,
+      "median_recovery_s": 2.7199999999999998
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "seeds": [
+    1456,
+    1457,
+    1458
+  ],
+  "native_mujoco_model": "simulation/integrated/train.xml",
+  "horizon_seconds": 5,
+  "successes": {
+    "runs/orthogonal/robust/actor_0010.npz": {
+      "floor_front": 3,
+      "floor_back": 3,
+      "floor_left": 2,
+      "floor_right": 3,
+      "push_front": 3,
+      "push_back": 3,
+      "push_left": 3,
+      "push_right": 2
+    },
+    "runs/integrated/mjlab-cpu/actor_0004.npz": {
+      "floor_front": 3,
+      "floor_back": 3,
+      "floor_left": 3,
+      "floor_right": 3,
+      "push_front": 3,
+      "push_back": 3,
+      "push_left": 3,
+      "push_right": 3
+    },
+    "runs/integrated/mjlab-cpu/actor_0008.npz": {
+      "floor_front": 3,
+      "floor_back": 3,
+      "floor_left": 3,
+      "floor_right": 3,
+      "push_front": 3,
+      "push_back": 3,
+      "push_left": 3,
+      "push_right": 3
+    },
+    "runs/integrated/mjlab-cpu/actor_0016.npz": {
+      "floor_front": 3,
+      "floor_back": 3,
+      "floor_left": 3,
+      "floor_right": 3,
+      "push_front": 3,
+      "push_back": 3,
+      "push_left": 3,
+      "push_right": 3
+    },
+    "runs/integrated/mjlab-cpu/actor_0024.npz": {
+      "floor_front": 3,
+      "floor_back": 3,
+      "floor_left": 3,
+      "floor_right": 3,
+      "push_front": 3,
+      "push_back": 3,
+      "push_left": 3,
+      "push_right": 3
+    },
+    "runs/integrated/mjlab-cpu/actor_0032.npz": {
+      "floor_front": 3,
+      "floor_back": 3,
+      "floor_left": 3,
+      "floor_right": 3,
+      "push_front": 3,
+      "push_back": 3,
+      "push_left": 3,
+      "push_right": 3
+    }
+  }
+}

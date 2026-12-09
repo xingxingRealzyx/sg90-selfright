@@ -1,0 +1,39 @@
+{
+  "assembly": "../print-fit.sc",
+  "sha256": "38ed1bd17530e78cc738447577045aa21df2c2df3aeec451fd6f613af4282049",
+  "closed_solids": 17,
+  "angles_deg_per_joint": [
+    -80,
+    -60,
+    -40,
+    -20,
+    0,
+    20,
+    40,
+    60,
+    80
+  ],
+  "solved_configurations": 81,
+  "unchecked_pairs": 0,
+  "unexpected_intersection_pairs": 0,
+  "intended_TPU_fits": [
+    {
+      "pair": [
+        "left_tip_pad",
+        "top"
+      ],
+      "configurations": 81,
+      "min_overlap_mm3": 9.70375,
+      "max_overlap_mm3": 9.70375
+    },
+    {
+      "pair": [
+        "right_tip_pad",
+        "top"
+      ],
+      "configurations": 81,
+      "min_overlap_mm3": 9.70375,
+      "max_overlap_mm3": 9.70375
+    }
+  ]
+}

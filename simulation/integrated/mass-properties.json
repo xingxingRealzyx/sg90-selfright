@@ -1,0 +1,80 @@
+{
+  "native_solidcraft_sha256": "3f2f8a1a4f2630903117cf07b0d79eac21edbb7d007e71813803f1005371a487",
+  "length_unit": "m",
+  "inertia_unit": "kg m^2",
+  "mass_unit": "kg",
+  "links": {
+    "base": {
+      "mass": 0.07730452369556919,
+      "com": [
+        -9.679287996530326e-09,
+        -0.0008321972992715313,
+        0.008474060768847701
+      ],
+      "full_inertia": [
+        2.950710985520528e-05,
+        2.862121308912666e-05,
+        2.383189887623986e-05,
+        4.0822835533814923e-11,
+        -1.1866238796694466e-10,
+        1.4717016744802064e-06
+      ],
+      "part_masses": {
+        "base": 0.025940388036179315,
+        "sole": 0.006952697528413337,
+        "ballast": 0.03144369259198189,
+        "hip_lid": 0.0018677455389946383,
+        "hip_servo": 0.009,
+        "estimated_ancillaries": 0.0021
+      }
+    },
+    "middle": {
+      "mass": 0.02155922413778849,
+      "com": [
+        -0.0026424825678696613,
+        0.00177159320434639,
+        0.037868846395353345
+      ],
+      "full_inertia": [
+        6.422307858925603e-06,
+        6.675581469782499e-06,
+        2.3036978530329045e-06,
+        -1.0161512454742127e-07,
+        3.7187001523007634e-07,
+        1.1877680435758711e-06
+      ],
+      "part_masses": {
+        "middle_link": 0.008982372075796878,
+        "knee_lid": 0.0018677468930912552,
+        "knee_servo": 0.009,
+        "hip_horn": 0.00045,
+        "hip_blue_cap": 0.00025910516890035847,
+        "estimated_ancillaries": 0.001
+      }
+    },
+    "top": {
+      "mass": 0.011231800060728324,
+      "com": [
+        0.004198372465942936,
+        0.00017051082770922957,
+        0.03069863460410535
+      ],
+      "full_inertia": [
+        3.989254050556759e-06,
+        4.176223350252503e-06,
+        1.0960120155007134e-06,
+        1.284059062198037e-08,
+        1.3302898557224701e-06,
+        -2.988611455368988e-08
+      ],
+      "part_masses": {
+        "top_link": 0.0069525062215501695,
+        "knee_horn": 0.00045,
+        "knee_blue_cap": 0.00025910554940930644,
+        "tip_tread": 0.0031701882897688487,
+        "estimated_ancillaries": 0.0004
+      }
+    }
+  },
+  "assumptions": "Closed CAD mesh mass properties. Steel 7850, PETG 1270, TPU 1210 kg/m3. Case envelope normalized to 9 g per SG90, each stock horn to 0.45 g. Printed parts use solid material density. Electronics and screws are lumped at nominal positions; no onboard battery."
+}

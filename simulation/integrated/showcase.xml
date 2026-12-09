@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="SG90 self-righting rod">
+  <compiler angle="radian" autolimits="true" />
+  <option timestep="0.002" integrator="implicitfast" gravity="0 0 -9.81" iterations="32" />
+  <default>
+    <geom condim="3" friction=".8 .003 .00002" solref="0.008 1" />
+    <default class="servo_joint">
+      <joint axis="0 1 0" limited="true" range="-1.3962634 1.3962634" damping="0.02023" armature="0.000025" frictionloss="0.0003" />
+    </default>
+  </default>
+  <visual>
+    <headlight ambient="0.5 0.5 0.5" diffuse="0.6 0.6 0.6" />
+  </visual>
+  <asset>
+    <material name="porcelain" rgba=".91 .86 .75 1" />
+    <material name="dark" rgba=".115 .12 .125 1" />
+    <material name="cobalt" rgba=".03 .19 .60 1" />
+    <material name="steel" rgba=".45 .48 .50 1" />
+    <material name="servo" rgba=".09 .29 .66 1" />
+    <material name="horn" rgba=".91 .88 .76 1" />
+    <mesh name="skin_base" file="assets/base.stl" />
+    <mesh name="skin_sole" file="assets/sole.stl" />
+    <mesh name="skin_ballast" file="assets/ballast.stl" />
+    <mesh name="skin_hip_lid" file="assets/hip_lid.stl" />
+    <mesh name="skin_hip_servo" file="assets/hip_servo.stl" />
+    <mesh name="base_hull_0" file="assets/base_hull_0.stl" />
+    <mesh name="base_hull_1" file="assets/base_hull_1.stl" />
+    <mesh name="base_hull_2" file="assets/base_hull_2.stl" />
+    <mesh name="skin_middle_link" file="assets/middle_link.stl" />
+    <mesh name="skin_knee_lid" file="assets/knee_lid.stl" />
+    <mesh name="skin_knee_servo" file="assets/knee_servo.stl" />
+    <mesh name="skin_hip_horn" file="assets/hip_horn.stl" />
+    <mesh name="skin_hip_blue_cap" file="assets/hip_blue_cap.stl" />
+    <mesh name="middle_hull_0" file="assets/middle_hull_0.stl" />
+    <mesh name="middle_hull_1" file="assets/middle_hull_1.stl" />
+    <mesh name="middle_hull_2" file="assets/middle_hull_2.stl" />
+    <mesh name="skin_top_link" file="assets/top_link.stl" />
+    <mesh name="skin_knee_horn" file="assets/knee_horn.stl" />
+    <mesh name="skin_knee_blue_cap" file="assets/knee_blue_cap.stl" />
+    <mesh name="skin_tip_tread" file="assets/tip_tread.stl" />
+    <mesh name="top_hull_0" file="assets/top_hull_0.stl" />
+    <mesh name="top_hull_1" file="assets/top_hull_1.stl" />
+    <mesh name="top_hull_2" file="assets/top_hull_2.stl" />
+  </asset>
+  <worldbody>
+    <light name="key" pos="0.2 -0.25 0.5" dir="-0.3 0.3 -1" directional="true" castshadow="true" />
+    <geom name="ground" type="plane" size="1 1 0.015" rgba="0.50 0.56 0.59 1" contype="1" conaffinity="2" friction=".8 .003 .00002" />
+    <body name="base" pos="0 0 0.004">
+      <freejoint name="root" />
+      <geom name="visual_base" type="mesh" mesh="skin_base" material="porcelain" group="1" contype="0" conaffinity="0" mass="0" />
+      <geom name="visual_sole" type="mesh" mesh="skin_sole" material="dark" group="1" contype="0" conaffinity="0" mass="0" />
+      <geom name="visual_ballast" type="mesh" mesh="skin_ballast" material="steel" group="1" contype="0" conaffinity="0" mass="0" />
+      <geom name="visual_hip_lid" type="mesh" mesh="skin_hip_lid" material="porcelain" group="1" contype="0" conaffinity="0" mass="0" />
+      <geom name="visual_hip_servo" type="mesh" mesh="skin_hip_servo" material="servo" group="1" contype="0" conaffinity="0" mass="0" />
+      <inertial mass="0.0773045237" pos="-9.679287997e-09 -0.0008321972993 0.008474060769" fullinertia="2.950710986e-05 2.862121309e-05 2.383189888e-05 4.082283553e-11 -1.18662388e-10 1.471701674e-06" />
+      <geom name="base_hull_0" type="mesh" contype="2" conaffinity="1" group="3" rgba="0 0 0 0" mass="0" mesh="base_hull_0" />
+      <geom name="base_hull_1" type="mesh" contype="2" conaffinity="1" group="3" rgba="0 0 0 0" mass="0" mesh="base_hull_1" />
+      <geom name="base_hull_2" type="mesh" contype="2" conaffinity="1" group="3" rgba="0 0 0 0" mass="0" mesh="base_hull_2" />
+      <geom name="foot_plate" type="box" contype="2" conaffinity="1" group="3" rgba="0 0 0 0" mass="0" pos="0 0 -.0035" size=".016 .025 .0005" />
+      <body name="middle" pos="0 0 0.04">
+        <joint name="hip" type="hinge" axis="0 1 0" class="servo_joint" />
+        <geom name="visual_middle_link" type="mesh" mesh="skin_middle_link" material="porcelain" group="1" contype="0" conaffinity="0" mass="0" />
+        <geom name="visual_knee_lid" type="mesh" mesh="skin_knee_lid" material="porcelain" group="1" contype="0" conaffinity="0" mass="0" />
+        <geom name="visual_knee_servo" type="mesh" mesh="skin_knee_servo" material="servo" group="1" contype="0" conaffinity="0" mass="0" />
+        <geom name="visual_hip_horn" type="mesh" mesh="skin_hip_horn" material="horn" group="1" contype="0" conaffinity="0" mass="0" />
+        <geom name="visual_hip_blue_cap" type="mesh" mesh="skin_hip_blue_cap" material="cobalt" group="1" contype="0" conaffinity="0" mass="0" />
+        <inertial mass="0.02155922414" pos="-0.002642482568 0.001771593204 0.0378688464" fullinertia="6.422307859e-06 6.67558147e-06 2.303697853e-06 -1.016151245e-07 3.718700152e-07 1.187768044e-06" />
+        <geom name="middle_hull_0" type="mesh" contype="2" conaffinity="1" group="3" rgba="0 0 0 0" mass="0" mesh="middle_hull_0" />
+        <geom name="middle_hull_1" type="mesh" contype="2" conaffinity="1" group="3" rgba="0 0 0 0" mass="0" mesh="middle_hull_1" />
+        <geom name="middle_hull_2" type="mesh" contype="2" conaffinity="1" group="3" rgba="0 0 0 0" mass="0" mesh="middle_hull_2" />
+        <body name="top" pos="0 0 0.05">
+          <joint name="knee" type="hinge" axis="1 0 0" class="servo_joint" />
+          <geom name="visual_top_link" type="mesh" mesh="skin_top_link" material="porcelain" group="1" contype="0" conaffinity="0" mass="0" />
+          <geom name="visual_knee_horn" type="mesh" mesh="skin_knee_horn" material="horn" group="1" contype="0" conaffinity="0" mass="0" />
+          <geom name="visual_knee_blue_cap" type="mesh" mesh="skin_knee_blue_cap" material="cobalt" group="1" contype="0" conaffinity="0" mass="0" />
+          <geom name="visual_tip_tread" type="mesh" mesh="skin_tip_tread" material="dark" group="1" contype="0" conaffinity="0" mass="0" />
+          <inertial mass="0.01123180006" pos="0.004198372466 0.0001705108277 0.0306986346" fullinertia="3.989254051e-06 4.17622335e-06 1.096012016e-06 1.284059062e-08 1.330289856e-06 -2.988611455e-08" />
+          <geom name="top_hull_0" type="mesh" contype="2" conaffinity="1" group="3" rgba="0 0 0 0" mass="0" mesh="top_hull_0" />
+          <geom name="top_hull_1" type="mesh" contype="2" conaffinity="1" group="3" rgba="0 0 0 0" mass="0" mesh="top_hull_1" />
+          <geom name="top_hull_2" type="mesh" contype="2" conaffinity="1" group="3" rgba="0 0 0 0" mass="0" mesh="top_hull_2" />
+          <geom name="tip_pad" type="cylinder" contype="2" conaffinity="1" group="3" rgba="0 0 0 0" mass="0" pos="-.0026 0 .048" quat=".70710678 .70710678 0 0" size=".006 .0163" />
+          <site name="head_tip" pos="-.0026 0 .054" size=".0003" rgba="0 0 0 0" />
+          <site name="push_point" pos="-.0026 0 .048" size=".0003" rgba="0 0 0 0" />
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <position name="hip_servo" joint="hip" kp="0.9" ctrlrange="-1.3962634 1.3962634" forcerange="-0.1765 0.1765" />
+    <position name="knee_servo" joint="knee" kp="0.9" ctrlrange="-1.3962634 1.3962634" forcerange="-0.1765 0.1765" />
+  </actuator>
+  <statistic center="0 0 0.078" extent="0.19" />
+</mujoco>

@@ -1,0 +1,61 @@
+backend=mjlab device=cuda:0 envs=128
+Warp 1.14.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.2
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA RTX PRO 6000 Blackwell Workstation Edition" (95 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /root/.cache/warp/1.14.0
+Module mujoco_warp._src.smooth e597d07 load on device 'cuda:0' took 7817.43 ms  (compiled)
+Module _nxn_broadphase__locals__kernel_df6640ed df6640e load on device 'cuda:0' took 592.11 ms  (compiled)
+Module _primitive_narrowphase__locals__primitive_narrowphase_9235de63 9235de6 load on device 'cuda:0' took 3224.90 ms  (compiled)
+Module mujoco_warp._src.constraint 880bd7f load on device 'cuda:0' took 118.98 ms  (compiled)
+Module _friction_dof__locals__kernel_3c14efda 3c14efd load on device 'cuda:0' took 302.44 ms  (compiled)
+Module _limit_slide_hinge__locals__kernel_4d6c55ab 4d6c55a load on device 'cuda:0' took 325.52 ms  (compiled)
+Module _efc_contact_init__locals__kernel_07a590e0 07a590e load on device 'cuda:0' took 199.93 ms  (compiled)
+Module _efc_contact_jac_dense__locals__kernel_5e1af9f9 1d73624 load on device 'cuda:0' took 823.62 ms  (compiled)
+Module _efc_contact_update__locals__kernel_8aad7bfd 8aad7bf load on device 'cuda:0' took 299.07 ms  (compiled)
+Module mujoco_warp._src.forward 687ddb7 load on device 'cuda:0' took 1940.73 ms  (compiled)
+Module mujoco_warp._src.passive 8ff6993 load on device 'cuda:0' took 3267.59 ms  (compiled)
+Module mujoco_warp._src.forward 2190340 load on device 'cuda:0' took 1943.10 ms  (compiled)
+Module _qfrc_smooth__locals__kernel_6eb3d958 6eb3d95 load on device 'cuda:0' took 131.00 ms  (compiled)
+Module mujoco_warp._src.support d1e71d9 load on device 'cuda:0' took 363.27 ms  (compiled)
+Module _tile_cholesky_factorize_solve_block__locals__kernel_96fe77a4 b3c84d4 load on device 'cuda:0' took 4193.34 ms  (compiled)
+Module _solve_init_dof__locals__kernel_99a497d1 99a497d load on device 'cuda:0' took 116.71 ms  (compiled)
+Module mujoco_warp._src.solver 245b5b3 load on device 'cuda:0' took 2281.78 ms  (compiled)
+Module _solve_init_jaref_kernel__locals__kernel_441f2857 441f285 load on device 'cuda:0' took 97.77 ms  (compiled)
+Module mul_m_kernel__locals___mul_m_fd2186c4 fd2186c load on device 'cuda:0' took 115.96 ms  (compiled)
+Module _update_constraint_efc__locals__kernel_4af8f110 4af8f11 load on device 'cuda:0' took 132.94 ms  (compiled)
+Module _update_constraint_init_qfrc_constraint_dense__locals__kernel_391cb5b4 391cb5b load on device 'cuda:0' took 114.19 ms  (compiled)
+Module _update_gradient_zero_grad_dot__locals__kernel_cb780630 cb78063 load on device 'cuda:0' took 70.57 ms  (compiled)
+Module _update_gradient_grad__locals__kernel_0cbf4927 0cbf492 load on device 'cuda:0' took 78.92 ms  (compiled)
+Module _update_gradient_JTDAJ_dense_tiled__locals__kernel_a567a140 cd94f59 load on device 'cuda:0' took 491.47 ms  (compiled)
+Module _update_gradient_cholesky__locals__kernel_72d6533b 9874e5a load on device 'cuda:0' took 2255.67 ms  (compiled)
+Module _linesearch_iterative_kernel__locals__kernel_fb5b8694 726f286 load on device 'cuda:0' took 462.00 ms  (compiled)
+Module _update_constraint_efc__locals__kernel_e30beb1f e30beb1 load on device 'cuda:0' took 146.39 ms  (compiled)
+Module _update_constraint_init_qfrc_constraint_dense__locals__kernel_5ba72bac 5ba72ba load on device 'cuda:0' took 118.10 ms  (compiled)
+Module _update_gradient_zero_grad_dot__locals__kernel_f708ee5f f708ee5 load on device 'cuda:0' took 88.70 ms  (compiled)
+Module _update_gradient_grad__locals__kernel_cb93df65 cb93df6 load on device 'cuda:0' took 80.52 ms  (compiled)
+Module _update_gradient_cholesky__locals__kernel_dfa18736 66fe7ce load on device 'cuda:0' took 1131.89 ms  (compiled)
+Module mujoco_warp._src.sensor 42e0a24 load on device 'cuda:0' took 3830.22 ms  (compiled)
+Module mujoco_warp._src.derivative e770e28 load on device 'cuda:0' took 1237.70 ms  (compiled)
+Module _next_time_builder__locals___next_time_95ad6d7a 95ad6d7 load on device 'cuda:0' took 109.98 ms  (compiled)
+Module reset_data__locals__reset_xfrc_applied_03030511 0303051 load on device 'cuda:0' took 72.95 ms  (compiled)
+Module reset_data__locals__reset_M_631075dd 631075d load on device 'cuda:0' took 70.38 ms  (compiled)
+Module reset_data__locals__reset_mocap_6513201c 6513201 load on device 'cuda:0' took 89.43 ms  (compiled)
+Module reset_data__locals__reset_contact_5c08f689 5c08f68 load on device 'cuda:0' took 107.18 ms  (compiled)
+Module reset_data__locals__reset_sleep_50b990da 50b990d load on device 'cuda:0' took 87.20 ms  (compiled)
+Module reset_data__locals__reset_nworld_69a10925 69a1092 load on device 'cuda:0' took 178.11 ms  (compiled)
+{"iteration": 1, "steps": 6144, "optimizer_updates": 12, "policy_loss": -0.002639, "value_loss": 2451.130615, "total_loss": 612.781189, "mean_reward_per_step": 2.7688, "mean_return_target": 34.327, "upright_fraction": 0.2764, "elapsed_sec": 0.7}
+{"iteration": 4, "steps": 24576, "optimizer_updates": 48, "policy_loss": -0.000997, "value_loss": 2985.602295, "total_loss": 746.400757, "mean_reward_per_step": 3.4728, "mean_return_target": 43.743, "upright_fraction": 0.3244, "elapsed_sec": 1.8}
+{"iteration": 8, "steps": 49152, "optimizer_updates": 96, "policy_loss": -0.000697, "value_loss": 5222.655762, "total_loss": 1305.664551, "mean_reward_per_step": 5.5043, "mean_return_target": 62.834, "upright_fraction": 0.5972, "elapsed_sec": 3.2}
+{"iteration": 12, "steps": 73728, "optimizer_updates": 144, "policy_loss": -0.001113, "value_loss": 3273.368652, "total_loss": 818.342224, "mean_reward_per_step": 4.8348, "mean_return_target": 45.051, "upright_fraction": 0.5339, "elapsed_sec": 4.6}
+{"iteration": 16, "steps": 98304, "optimizer_updates": 192, "policy_loss": -0.000761, "value_loss": 4070.706055, "total_loss": 1017.677002, "mean_reward_per_step": 4.33, "mean_return_target": 51.828, "upright_fraction": 0.4541, "elapsed_sec": 6.1}
+{"iteration": 20, "steps": 122880, "optimizer_updates": 240, "policy_loss": -0.000753, "value_loss": 6368.195312, "total_loss": 1592.049194, "mean_reward_per_step": 6.5479, "mean_return_target": 75.63, "upright_fraction": 0.7344, "elapsed_sec": 7.5}
+{"iteration": 24, "steps": 147456, "optimizer_updates": 288, "policy_loss": -0.000988, "value_loss": 1894.901367, "total_loss": 473.725586, "mean_reward_per_step": 4.0836, "mean_return_target": 34.479, "upright_fraction": 0.4367, "elapsed_sec": 9.0}
+{"iteration": 28, "steps": 172032, "optimizer_updates": 336, "policy_loss": -0.00104, "value_loss": 4845.554688, "total_loss": 1211.388672, "mean_reward_per_step": 5.1, "mean_return_target": 61.474, "upright_fraction": 0.554, "elapsed_sec": 10.4}
+{"iteration": 32, "steps": 196608, "optimizer_updates": 384, "policy_loss": -0.001437, "value_loss": 6560.634277, "total_loss": 1640.158203, "mean_reward_per_step": 6.6977, "mean_return_target": 77.802, "upright_fraction": 0.7716, "elapsed_sec": 11.8}
+{"iteration": 36, "steps": 221184, "optimizer_updates": 432, "policy_loss": -0.001155, "value_loss": 2411.227295, "total_loss": 602.806946, "mean_reward_per_step": 2.8506, "mean_return_target": 38.165, "upright_fraction": 0.2799, "elapsed_sec": 13.3}
+{"iteration": 40, "steps": 245760, "optimizer_updates": 480, "policy_loss": -0.000479, "value_loss": 5807.493652, "total_loss": 1451.874023, "mean_reward_per_step": 6.0105, "mean_return_target": 71.212, "upright_fraction": 0.6867, "elapsed_sec": 14.7}
+{"iteration": 44, "steps": 270336, "optimizer_updates": 528, "policy_loss": -0.00022, "value_loss": 4195.39209, "total_loss": 1048.849121, "mean_reward_per_step": 5.5912, "mean_return_target": 58.117, "upright_fraction": 0.6354, "elapsed_sec": 16.1}
+{"iteration": 48, "steps": 294912, "optimizer_updates": 576, "policy_loss": -0.001043, "value_loss": 4037.316895, "total_loss": 1009.329346, "mean_reward_per_step": 4.2556, "mean_return_target": 55.054, "upright_fraction": 0.4603, "elapsed_sec": 17.6}

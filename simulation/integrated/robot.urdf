@@ -1,0 +1,197 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="porcelain_sg90">
+  <material name="porcelain">
+    <color rgba=".91 .86 .75 1" />
+  </material>
+  <material name="dark">
+    <color rgba=".115 .12 .125 1" />
+  </material>
+  <material name="cobalt">
+    <color rgba=".03 .19 .60 1" />
+  </material>
+  <material name="steel">
+    <color rgba=".45 .48 .50 1" />
+  </material>
+  <material name="servo">
+    <color rgba=".09 .29 .66 1" />
+  </material>
+  <material name="horn">
+    <color rgba=".91 .88 .76 1" />
+  </material>
+  <link name="base">
+    <visual name="base">
+      <geometry>
+        <mesh filename="assets/base.stl" />
+      </geometry>
+      <material name="porcelain" />
+    </visual>
+    <visual name="sole">
+      <geometry>
+        <mesh filename="assets/sole.stl" />
+      </geometry>
+      <material name="dark" />
+    </visual>
+    <visual name="ballast">
+      <geometry>
+        <mesh filename="assets/ballast.stl" />
+      </geometry>
+      <material name="steel" />
+    </visual>
+    <visual name="hip_lid">
+      <geometry>
+        <mesh filename="assets/hip_lid.stl" />
+      </geometry>
+      <material name="porcelain" />
+    </visual>
+    <visual name="hip_servo">
+      <geometry>
+        <mesh filename="assets/hip_servo.stl" />
+      </geometry>
+      <material name="servo" />
+    </visual>
+    <inertial>
+      <origin xyz="-9.679287997e-09 -0.0008321972993 0.008474060769" rpy="0 0 0" />
+      <mass value="0.07730452369556919" />
+      <inertia ixx="2.95071098552e-05" iyy="2.86212130891e-05" izz="2.38318988762e-05" ixy="4.08228355338e-11" ixz="-1.18662387967e-10" iyz="1.47170167448e-06" />
+    </inertial>
+    <collision name="base_hull_0">
+      <geometry>
+        <mesh filename="assets/base_hull_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="base_hull_1">
+      <geometry>
+        <mesh filename="assets/base_hull_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="base_hull_2">
+      <geometry>
+        <mesh filename="assets/base_hull_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="foot_plate">
+      <origin xyz="0 0 -.0035" rpy="0 0 0" />
+      <geometry>
+        <box size=".032 .050 .001" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="middle">
+    <visual name="middle_link">
+      <geometry>
+        <mesh filename="assets/middle_link.stl" />
+      </geometry>
+      <material name="porcelain" />
+    </visual>
+    <visual name="knee_lid">
+      <geometry>
+        <mesh filename="assets/knee_lid.stl" />
+      </geometry>
+      <material name="porcelain" />
+    </visual>
+    <visual name="knee_servo">
+      <geometry>
+        <mesh filename="assets/knee_servo.stl" />
+      </geometry>
+      <material name="servo" />
+    </visual>
+    <visual name="hip_horn">
+      <geometry>
+        <mesh filename="assets/hip_horn.stl" />
+      </geometry>
+      <material name="horn" />
+    </visual>
+    <visual name="hip_blue_cap">
+      <geometry>
+        <mesh filename="assets/hip_blue_cap.stl" />
+      </geometry>
+      <material name="cobalt" />
+    </visual>
+    <inertial>
+      <origin xyz="-0.002642482568 0.001771593204 0.0378688464" rpy="0 0 0" />
+      <mass value="0.02155922413778849" />
+      <inertia ixx="6.42230785893e-06" iyy="6.67558146978e-06" izz="2.30369785303e-06" ixy="-1.01615124547e-07" ixz="3.7187001523e-07" iyz="1.18776804358e-06" />
+    </inertial>
+    <collision name="middle_hull_0">
+      <geometry>
+        <mesh filename="assets/middle_hull_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="middle_hull_1">
+      <geometry>
+        <mesh filename="assets/middle_hull_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="middle_hull_2">
+      <geometry>
+        <mesh filename="assets/middle_hull_2.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="hip" type="revolute">
+    <parent link="base" />
+    <child link="middle" />
+    <origin xyz="0 0 .040" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1.3962634" upper="1.3962634" effort=".1765" velocity="8.73" />
+  </joint>
+  <link name="top">
+    <visual name="top_link">
+      <geometry>
+        <mesh filename="assets/top_link.stl" />
+      </geometry>
+      <material name="porcelain" />
+    </visual>
+    <visual name="knee_horn">
+      <geometry>
+        <mesh filename="assets/knee_horn.stl" />
+      </geometry>
+      <material name="horn" />
+    </visual>
+    <visual name="knee_blue_cap">
+      <geometry>
+        <mesh filename="assets/knee_blue_cap.stl" />
+      </geometry>
+      <material name="cobalt" />
+    </visual>
+    <visual name="tip_tread">
+      <geometry>
+        <mesh filename="assets/tip_tread.stl" />
+      </geometry>
+      <material name="dark" />
+    </visual>
+    <inertial>
+      <origin xyz="0.004198372466 0.0001705108277 0.0306986346" rpy="0 0 0" />
+      <mass value="0.011231800060728324" />
+      <inertia ixx="3.98925405056e-06" iyy="4.17622335025e-06" izz="1.0960120155e-06" ixy="1.2840590622e-08" ixz="1.33028985572e-06" iyz="-2.98861145537e-08" />
+    </inertial>
+    <collision name="top_hull_0">
+      <geometry>
+        <mesh filename="assets/top_hull_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="top_hull_1">
+      <geometry>
+        <mesh filename="assets/top_hull_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="top_hull_2">
+      <geometry>
+        <mesh filename="assets/top_hull_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="tip_pad">
+      <origin xyz="-.0026 0 .048" rpy="1.57079632679 0 0" />
+      <geometry>
+        <cylinder radius=".006" length=".0326" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="knee" type="revolute">
+    <parent link="middle" />
+    <child link="top" />
+    <origin xyz="0 0 .050" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-1.3962634" upper="1.3962634" effort=".1765" velocity="8.73" />
+  </joint>
+</robot>

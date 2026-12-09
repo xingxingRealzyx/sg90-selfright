@@ -1,0 +1,356 @@
+{
+  "pass": true,
+  "frozen_robot_sha256": "3f2f8a1a4f2630903117cf07b0d79eac21edbb7d007e71813803f1005371a487",
+  "units": "mm",
+  "features_api": "build_battery_parts() returns three named appendable SolidCraft feature lists; sole translated [0,0,-8.8]; original ballast replaced.",
+  "checked_solids": 20,
+  "assembly_datums": {
+    "original_floor": 0,
+    "new_floor": -8.8,
+    "reuse_sole_top": -6.8,
+    "tray_structure": [
+      -6.8,
+      2.0
+    ],
+    "protected_sleeve_top": 4.6,
+    "ballast": [
+      2.0,
+      4.0
+    ],
+    "pcb": [
+      4.5,
+      5.5
+    ]
+  },
+  "pouch": {
+    "packaged_size_xyz": [
+      20.0,
+      30.0,
+      5.0
+    ],
+    "location_min": [
+      -10.0,
+      -15.0,
+      -6.1
+    ],
+    "location_max": [
+      10.0,
+      15.0,
+      -1.1
+    ],
+    "short_edge_leads": "-Y",
+    "nominal_chamber_xyz": [
+      22.4,
+      32.4,
+      7.4
+    ],
+    "soft_retaining_pad_including_pull_ribbon": 0.7,
+    "optional_roof_film": 0.2,
+    "effective_chamber_before_bottom_pad": 7.2,
+    "after_bottom_pad": 6.5,
+    "gap_to_roof_film_above_cell": 1.5,
+    "flat_petg_separating_wall": 1.4,
+    "lateral_gap_each_side_at_pack_faces": 1.2,
+    "fit_assumption": "Purchased 20x30x5 envelope includes folded tabs, protective circuit, wrap and seal; square-edged bounding pack tested with 0.3 mm XY expansion and rounded corners R0.8."
+  },
+  "lead_path": {
+    "wires": 2,
+    "jacket_od_max_each": 0.9,
+    "centres_x": [
+      -0.55,
+      0.55
+    ],
+    "clearance_gauge_dia_each": 1.05,
+    "minimum_nominal_centerline_bend_radius": 3.0,
+    "arc_max_sagitta_mm": 0.01142,
+    "start_centers_yz": [
+      -15,
+      -3.6
+    ],
+    "board_edge_yz": [
+      -13,
+      6.12
+    ],
+    "gland_clear_xy": [
+      3.05,
+      3.05
+    ],
+    "steel_notch": {
+      "width": 6,
+      "circular_tip_radius": 3,
+      "centre_xy": [
+        0,
+        -20.7
+      ]
+    },
+    "routing": "Hand feed bare ends or individual precrimped contacts separately. No connector body clears the tested route. Keep the PCB-edge termination direction aligned with +Y."
+  },
+  "fasteners": {
+    "count": 4,
+    "type": "M2 x 16 ISO-style countersunk; nominal under-flush-top overall length",
+    "centres_xy": [
+      [
+        -19.5,
+        -19.5
+      ],
+      [
+        -19.5,
+        19.5
+      ],
+      [
+        19.5,
+        -19.5
+      ],
+      [
+        19.5,
+        19.5
+      ]
+    ],
+    "original_sole_clearance_dia": 2.24,
+    "tray_clearance_dia": 2.36,
+    "plate_hole_dia": 2.2,
+    "existing_base_pilot_dia": 1.66,
+    "approx_tip_z": 7.2,
+    "nominal_thread_engagement": 3.2,
+    "note": "Reuse screw pattern and original sole. Determine torque/retention from a printed coupon; pilot capacity untested."
+  },
+  "volume_mm3": {
+    "battery_tray": 8099.1545,
+    "ballast_cable_relief": 3955.4648,
+    "pouch_cell": 2995.708,
+    "sole": 5746.8375,
+    "ballast": 4005.3391
+  },
+  "geometric_solid_petg_mass_at_1p27_g_cm3": 10.29,
+  "removed_steel_mass_g_at_7p85": 0.392,
+  "assembly_order": [
+    "Remove sole and stock steel; fit replacement steel, deburr the U-notch and bond insulated PCB to top.",
+    "With the battery removed, engage the open U notch with the protective sleeve by sliding the plate in its horizontal plane from +Y toward its final position on the tray.",
+    "Attach a removable nonconductive pad and an optional thin pull ribbon to the solid inner face of the sole. Pad and ribbon together are 0.70 nominal.",
+    "Feed two flexible battery leads through the short-edge chase and smooth gland; terminate or mate after routing. Provide enough slack to remove the sole with the cell.",
+    "Install the tray/steel/PCB assembly vertically into the base. Fit the padded sole and cell from underneath. Seat four M2 screws against the PETG bosses; the pouch stays uncaptured by screws."
+  ],
+  "checks": {
+    "assembly": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "screw_-1_-1": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "screw_-1_1": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "screw_1_-1": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "screw_1_1": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "steel_lateral_capture": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "upper_stack_insert": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "steel_vertical_insert": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "lip_vertical_insert": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "pouch_insertion_with_0p3mm_xy": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge -0.55 segment 0": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge -0.55 segment 1": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge -0.55 segment 2": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge -0.55 segment 3": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge -0.55 segment 4": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge -0.55 segment 5": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge -0.55 segment 6": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge -0.55 segment 7": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge -0.55 segment 8": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge -0.55 segment 9": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge -0.55 segment 10": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge -0.55 segment 11": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge -0.55 segment 12": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge -0.55 segment 13": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge -0.55 segment 14": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge -0.55 segment 15": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge -0.55 segment 16": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge -0.55 segment 17": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge -0.55 segment 18": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge -0.55 segment 19": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge -0.55 segment 20": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge 0.55 segment 0": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge 0.55 segment 1": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge 0.55 segment 2": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge 0.55 segment 3": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge 0.55 segment 4": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge 0.55 segment 5": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge 0.55 segment 6": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge 0.55 segment 7": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge 0.55 segment 8": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge 0.55 segment 9": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge 0.55 segment 10": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge 0.55 segment 11": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge 0.55 segment 12": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge 0.55 segment 13": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge 0.55 segment 14": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge 0.55 segment 15": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge 0.55 segment 16": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge 0.55 segment 17": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge 0.55 segment 18": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge 0.55 segment 19": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "wire gauge 0.55 segment 20": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "battery PCB full swept clearance": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "battery PCB middle tier": {
+      "overlaps": [],
+      "unchecked": 0
+    },
+    "battery PCB central tier": {
+      "overlaps": [],
+      "unchecked": 0
+    }
+  },
+  "limits": "Nominal solids and conservative continuous transfer sweeps. Bend-radius allowance must match the actual wire. No hot handling, charging design, impact/vibration, pressure, battery swelling life, adhesive, torque or physical fit was tested. Changed mass and sole height require new robot dynamics and recovery validation."
+}

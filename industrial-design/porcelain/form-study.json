@@ -1,0 +1,79 @@
+{
+  "commands": [
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "Internal spine",
+        "operation": "new",
+        "body_name": "Form model bridge",
+        "axis": "Z",
+        "base": [
+          0,
+          0,
+          1
+        ],
+        "radius": 1.65,
+        "height": 142
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "Hip static pin",
+        "operation": "join",
+        "targets": [
+          "Form model bridge"
+        ],
+        "axis": "Y",
+        "base": [
+          0,
+          -13.1,
+          44
+        ],
+        "radius": 2.85,
+        "height": 23.8
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "Knee static pin",
+        "operation": "join",
+        "targets": [
+          "Form model bridge"
+        ],
+        "axis": "X",
+        "base": [
+          -10.6,
+          0,
+          94
+        ],
+        "radius": 2.85,
+        "height": 24
+      }
+    },
+    {
+      "command": "solid.combine",
+      "params": {
+        "target": "Form model bridge",
+        "tools": [
+          "Stationary fairing",
+          "Ground edge",
+          "Hip porcelain cheek",
+          "Hip gasket",
+          "Hip cobalt cover",
+          "Floating middle shell",
+          "Hip coupling",
+          "Knee porcelain cheek",
+          "Knee gasket",
+          "Knee cobalt cover",
+          "Moving crown shell",
+          "Knee coupling",
+          "Contact cushion"
+        ],
+        "operation": "join",
+        "keep_tools": false
+      }
+    }
+  ]
+}

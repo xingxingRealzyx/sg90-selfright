@@ -1,0 +1,51 @@
+<mujoco model="SG90 self-righting rod">
+  <compiler angle="radian" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" gravity="0 0 -9.81" iterations="32"/>
+  <default>
+    <geom condim="3" friction="0.8 0.006 0.0001" solref="0.008 1"/>
+    <default class="servo_joint">
+      <joint axis="0 1 0" limited="true" range="-1.3962634 1.3962634"
+             damping="0.02023" armature="0.000025" frictionloss="0.0003"/>
+    </default>
+  </default>
+  <visual>
+    <headlight ambient="0.5 0.5 0.5" diffuse="0.6 0.6 0.6"/>
+  </visual>
+  <asset>
+    <material name="graphite" rgba="0.16 0.20 0.24 1"/>
+    <material name="servo_blue" rgba="0.06 0.37 0.83 1"/>
+    <material name="link_white" rgba="0.78 0.84 0.86 1"/>
+    <material name="nose_orange" rgba="0.95 0.42 0.09 1"/>
+  </asset>
+  <worldbody>
+    <light name="key" pos="0.2 -0.25 0.5" dir="-0.3 0.3 -1" directional="true"/>
+    <geom name="ground" type="plane" size="1 1 0.015" rgba="0.50 0.56 0.59 1"/>
+    <!-- Free on the ground. The two position servos bend about perpendicular axes. -->
+    <body name="base" pos="0 0 0.004">
+      <freejoint name="root"/>
+      <inertial pos="0 0 0.006" mass="0.055" diaginertia="1.9404e-5 1.9404e-5 2.8028e-5"/>
+      <geom name="foot_plate" type="box" size="0.028 0.028 0.004" material="graphite"/>
+      <geom name="base_frame" type="box" pos="0 0 0.020" size="0.0085 0.0135 0.016" material="link_white"/>
+      <geom name="first_servo" type="box" pos="0 0 0.030" size="0.008 0.0105 0.0135" material="servo_blue"/>
+      <body name="middle" pos="0 0 0.040">
+        <joint name="hip" class="servo_joint" type="hinge"/>
+        <inertial pos="0 0 0.030" mass="0.017" diaginertia="0.0000047 0.0000043 0.0000017"/>
+        <geom name="middle_link" type="box" pos="0 0 0.024" size="0.0055 0.011 0.020" material="link_white"/>
+        <geom name="second_servo" type="box" pos="0 0 0.037" size="0.008 0.0105 0.0125" material="servo_blue"/>
+        <body name="top" pos="0 0 0.050">
+          <joint name="knee" class="servo_joint" type="hinge" axis="1 0 0"/>
+          <inertial pos="0 0 0.031" mass="0.011" diaginertia="0.0000031 0.0000029 0.0000008"/>
+          <geom name="top_link" type="box" pos="0 0 0.025" size="0.0055 0.0105 0.022" material="link_white"/>
+          <geom name="tip_pad" type="capsule" fromto="0 -0.012 0.048 0 0.012 0.048" size="0.006" material="nose_orange"/>
+          <site name="head_tip" pos="0 0 0.054" size="0.002" rgba="1 0.5 0 0"/>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <!-- Position servos at 4.8 V. The torque cap and joint damping give a
+         full-drive, unloaded speed of 0.1765 / 0.02023 = 8.72 rad/s. -->
+    <position name="hip_servo" joint="hip" kp="0.9" ctrlrange="-1.3962634 1.3962634" forcerange="-0.1765 0.1765"/>
+    <position name="knee_servo" joint="knee" kp="0.9" ctrlrange="-1.3962634 1.3962634" forcerange="-0.1765 0.1765"/>
+  </actuator>
+</mujoco>

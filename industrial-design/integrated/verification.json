@@ -1,0 +1,1590 @@
+{
+  "assembly": "robot.sc",
+  "native_sha256": "3f2f8a1a4f2630903117cf07b0d79eac21edbb7d007e71813803f1005371a487",
+  "mode": "full",
+  "pass": true,
+  "closed_solid_count": 14,
+  "solids": {
+    "base": {
+      "closed": true,
+      "shells": 1,
+      "volume_mm3": 20436.12366331029,
+      "bbox": {
+        "max": [
+          28.040179472721515,
+          28.040251748694914,
+          57.73356760628902
+        ],
+        "min": [
+          -28.040179472721523,
+          -28.039974499183607,
+          1.9999999999999964
+        ]
+      }
+    },
+    "middle_link": {
+      "closed": true,
+      "shells": 1,
+      "volume_mm3": 7077.932718410386,
+      "bbox": {
+        "max": [
+          10.700000000000001,
+          16.600000000000005,
+          107.73356760628903
+        ],
+        "min": [
+          -13.450000000000006,
+          -10.519928677508474,
+          32.2
+        ]
+      }
+    },
+    "top_link": {
+      "closed": true,
+      "shells": 1,
+      "volume_mm3": 5478.073259545359,
+      "bbox": {
+        "max": [
+          16.600000000000005,
+          12.200000000000001,
+          144.80000000000004
+        ],
+        "min": [
+          -7.975,
+          -12.200000000000001,
+          82.2
+        ]
+      }
+    },
+    "hip_lid": {
+      "closed": true,
+      "shells": 1,
+      "volume_mm3": 1471.0939308324298,
+      "bbox": {
+        "max": [
+          10.12,
+          -13.61999999999998,
+          57.46037903880939
+        ],
+        "min": [
+          -10.12,
+          -17.440000000000005,
+          19.849999999999987
+        ]
+      }
+    },
+    "knee_lid": {
+      "closed": true,
+      "shells": 1,
+      "volume_mm3": 1471.0939308324298,
+      "bbox": {
+        "max": [
+          -13.619999999999994,
+          10.12,
+          107.46037903880939
+        ],
+        "min": [
+          -17.440000000000005,
+          -10.12,
+          69.84999999999998
+        ]
+      }
+    },
+    "hip_blue_cap": {
+      "closed": true,
+      "shells": 1,
+      "volume_mm3": 204.08936313037464,
+      "bbox": {
+        "max": [
+          5.2,
+          18.470000000000002,
+          49.2
+        ],
+        "min": [
+          -5.2,
+          14.859999999999996,
+          38.8
+        ]
+      }
+    },
+    "knee_blue_cap": {
+      "closed": true,
+      "shells": 1,
+      "volume_mm3": 204.0893631303744,
+      "bbox": {
+        "max": [
+          18.470000000000002,
+          5.199999999999998,
+          99.2
+        ],
+        "min": [
+          14.859999999999996,
+          -5.199999999999999,
+          88.8
+        ]
+      }
+    },
+    "sole": {
+      "closed": true,
+      "shells": 1,
+      "volume_mm3": 5746.837521592305,
+      "bbox": {
+        "max": [
+          27.77111923434366,
+          27.77111923434366,
+          2.0
+        ],
+        "min": [
+          -27.77111923434366,
+          -27.77111923434366,
+          -7.037756620861945e-15
+        ]
+      }
+    },
+    "tip_tread": {
+      "closed": true,
+      "shells": 1,
+      "volume_mm3": 2621.313852980317,
+      "bbox": {
+        "max": [
+          3.400000000000002,
+          16.3,
+          148.00000000000003
+        ],
+        "min": [
+          -8.600000000000003,
+          -16.300000000000004,
+          135.99999999999997
+        ]
+      }
+    },
+    "ballast": {
+      "closed": true,
+      "shells": 1,
+      "volume_mm3": 4005.3391188365667,
+      "bbox": {
+        "max": [
+          22.5,
+          22.5,
+          4.000000000000001
+        ],
+        "min": [
+          -22.5,
+          -22.5,
+          1.9999999999999865
+        ]
+      }
+    },
+    "hip_horn": {
+      "closed": true,
+      "shells": 1,
+      "volume_mm3": 251.86322064613358,
+      "bbox": {
+        "max": [
+          3.2,
+          13.600000000000003,
+          56.35
+        ],
+        "min": [
+          -3.1999999999999997,
+          9.649999999999999,
+          31.65
+        ]
+      }
+    },
+    "knee_horn": {
+      "closed": true,
+      "shells": 1,
+      "volume_mm3": 251.86322064613412,
+      "bbox": {
+        "max": [
+          13.600000000000005,
+          3.2000000000000033,
+          106.35
+        ],
+        "min": [
+          9.649999999999999,
+          -3.2000000000000037,
+          81.65
+        ]
+      }
+    },
+    "hip_servo": {
+      "closed": true,
+      "shells": 1,
+      "volume_mm3": 6645.9665393312025,
+      "bbox": {
+        "max": [
+          6.1,
+          11.650000000000002,
+          54.400000000000006
+        ],
+        "min": [
+          -6.1,
+          -15.0,
+          22.2
+        ]
+      }
+    },
+    "knee_servo": {
+      "closed": true,
+      "shells": 1,
+      "volume_mm3": 6645.966539331199,
+      "bbox": {
+        "max": [
+          11.650000000000002,
+          6.1,
+          104.4
+        ],
+        "min": [
+          -15.0,
+          -6.1,
+          72.2
+        ]
+      }
+    }
+  },
+  "step_closed_solid_count": 14,
+  "step_sha256": "fbdbcb737d11c8af3b4d980513da73fe0688421252207ad6723349781edfd46b",
+  "hinges": {
+    "Hip Y": {
+      "frame_a": {
+        "origin": [
+          0.0,
+          0.0,
+          44.0
+        ],
+        "z": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "limits_deg": [
+        -80.0,
+        80.0
+      ]
+    },
+    "Knee X": {
+      "frame_a": {
+        "origin": [
+          0.0,
+          0.0,
+          94.0
+        ],
+        "z": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "limits_deg": [
+        -80.0,
+        80.0
+      ]
+    }
+  },
+  "body_pairs_per_pose": 91,
+  "pose_count": 81,
+  "checked_pose_pairs": 7371,
+  "failures": [],
+  "intersections_by_pair": [],
+  "poses": [
+    {
+      "requested_deg": [
+        -80,
+        -80
+      ],
+      "solved_deg": {
+        "Hip Y": -80.0,
+        "Knee X": -80.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 26,
+      "clear_by_bounds": 65,
+      "clear_by_mesh": 21,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -80,
+        -60
+      ],
+      "solved_deg": {
+        "Hip Y": -80.0,
+        "Knee X": -60.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 26,
+      "clear_by_bounds": 65,
+      "clear_by_mesh": 21,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -80,
+        -40
+      ],
+      "solved_deg": {
+        "Hip Y": -80.0,
+        "Knee X": -40.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 26,
+      "clear_by_bounds": 65,
+      "clear_by_mesh": 21,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -80,
+        -20
+      ],
+      "solved_deg": {
+        "Hip Y": -80.0,
+        "Knee X": -20.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 26,
+      "clear_by_bounds": 65,
+      "clear_by_mesh": 21,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -80,
+        0
+      ],
+      "solved_deg": {
+        "Hip Y": -80.0,
+        "Knee X": 0.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 26,
+      "clear_by_bounds": 65,
+      "clear_by_mesh": 21,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -80,
+        20
+      ],
+      "solved_deg": {
+        "Hip Y": -80.0,
+        "Knee X": 20.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 26,
+      "clear_by_bounds": 65,
+      "clear_by_mesh": 21,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -80,
+        40
+      ],
+      "solved_deg": {
+        "Hip Y": -80.0,
+        "Knee X": 40.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 26,
+      "clear_by_bounds": 65,
+      "clear_by_mesh": 21,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -80,
+        60
+      ],
+      "solved_deg": {
+        "Hip Y": -80.0,
+        "Knee X": 60.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 26,
+      "clear_by_bounds": 65,
+      "clear_by_mesh": 21,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -80,
+        80
+      ],
+      "solved_deg": {
+        "Hip Y": -80.0,
+        "Knee X": 80.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 26,
+      "clear_by_bounds": 65,
+      "clear_by_mesh": 21,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -60,
+        -80
+      ],
+      "solved_deg": {
+        "Hip Y": -60.0,
+        "Knee X": -80.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 28,
+      "clear_by_bounds": 63,
+      "clear_by_mesh": 23,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -60,
+        -60
+      ],
+      "solved_deg": {
+        "Hip Y": -60.0,
+        "Knee X": -60.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 27,
+      "clear_by_bounds": 64,
+      "clear_by_mesh": 22,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -60,
+        -40
+      ],
+      "solved_deg": {
+        "Hip Y": -60.0,
+        "Knee X": -40.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 27,
+      "clear_by_bounds": 64,
+      "clear_by_mesh": 22,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -60,
+        -20
+      ],
+      "solved_deg": {
+        "Hip Y": -60.0,
+        "Knee X": -20.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 27,
+      "clear_by_bounds": 64,
+      "clear_by_mesh": 22,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -60,
+        0
+      ],
+      "solved_deg": {
+        "Hip Y": -60.0,
+        "Knee X": 0.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 27,
+      "clear_by_bounds": 64,
+      "clear_by_mesh": 22,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -60,
+        20
+      ],
+      "solved_deg": {
+        "Hip Y": -60.0,
+        "Knee X": 20.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 27,
+      "clear_by_bounds": 64,
+      "clear_by_mesh": 22,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -60,
+        40
+      ],
+      "solved_deg": {
+        "Hip Y": -60.0,
+        "Knee X": 40.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 27,
+      "clear_by_bounds": 64,
+      "clear_by_mesh": 22,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -60,
+        60
+      ],
+      "solved_deg": {
+        "Hip Y": -60.0,
+        "Knee X": 60.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 27,
+      "clear_by_bounds": 64,
+      "clear_by_mesh": 22,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -60,
+        80
+      ],
+      "solved_deg": {
+        "Hip Y": -60.0,
+        "Knee X": 80.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 28,
+      "clear_by_bounds": 63,
+      "clear_by_mesh": 23,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -40,
+        -80
+      ],
+      "solved_deg": {
+        "Hip Y": -40.0,
+        "Knee X": -80.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 28,
+      "clear_by_bounds": 63,
+      "clear_by_mesh": 23,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -40,
+        -60
+      ],
+      "solved_deg": {
+        "Hip Y": -40.0,
+        "Knee X": -60.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 29,
+      "clear_by_bounds": 62,
+      "clear_by_mesh": 24,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -40,
+        -40
+      ],
+      "solved_deg": {
+        "Hip Y": -40.0,
+        "Knee X": -40.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 30,
+      "clear_by_bounds": 61,
+      "clear_by_mesh": 25,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -40,
+        -20
+      ],
+      "solved_deg": {
+        "Hip Y": -40.0,
+        "Knee X": -20.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 29,
+      "clear_by_bounds": 62,
+      "clear_by_mesh": 24,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -40,
+        0
+      ],
+      "solved_deg": {
+        "Hip Y": -40.0,
+        "Knee X": 0.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 29,
+      "clear_by_bounds": 62,
+      "clear_by_mesh": 24,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -40,
+        20
+      ],
+      "solved_deg": {
+        "Hip Y": -40.0,
+        "Knee X": 20.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 29,
+      "clear_by_bounds": 62,
+      "clear_by_mesh": 24,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -40,
+        40
+      ],
+      "solved_deg": {
+        "Hip Y": -40.0,
+        "Knee X": 40.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 29,
+      "clear_by_bounds": 62,
+      "clear_by_mesh": 24,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -40,
+        60
+      ],
+      "solved_deg": {
+        "Hip Y": -40.0,
+        "Knee X": 60.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 29,
+      "clear_by_bounds": 62,
+      "clear_by_mesh": 24,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -40,
+        80
+      ],
+      "solved_deg": {
+        "Hip Y": -40.0,
+        "Knee X": 80.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 28,
+      "clear_by_bounds": 63,
+      "clear_by_mesh": 23,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -20,
+        -80
+      ],
+      "solved_deg": {
+        "Hip Y": -20.0,
+        "Knee X": -80.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 27,
+      "clear_by_bounds": 64,
+      "clear_by_mesh": 22,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -20,
+        -60
+      ],
+      "solved_deg": {
+        "Hip Y": -20.0,
+        "Knee X": -60.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 27,
+      "clear_by_bounds": 64,
+      "clear_by_mesh": 22,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -20,
+        -40
+      ],
+      "solved_deg": {
+        "Hip Y": -20.0,
+        "Knee X": -40.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 27,
+      "clear_by_bounds": 64,
+      "clear_by_mesh": 22,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -20,
+        -20
+      ],
+      "solved_deg": {
+        "Hip Y": -20.0,
+        "Knee X": -20.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 27,
+      "clear_by_bounds": 64,
+      "clear_by_mesh": 22,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -20,
+        0
+      ],
+      "solved_deg": {
+        "Hip Y": -20.0,
+        "Knee X": 0.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 27,
+      "clear_by_bounds": 64,
+      "clear_by_mesh": 22,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -20,
+        20
+      ],
+      "solved_deg": {
+        "Hip Y": -20.0,
+        "Knee X": 20.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 27,
+      "clear_by_bounds": 64,
+      "clear_by_mesh": 22,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -20,
+        40
+      ],
+      "solved_deg": {
+        "Hip Y": -20.0,
+        "Knee X": 40.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 27,
+      "clear_by_bounds": 64,
+      "clear_by_mesh": 22,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -20,
+        60
+      ],
+      "solved_deg": {
+        "Hip Y": -20.0,
+        "Knee X": 60.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 27,
+      "clear_by_bounds": 64,
+      "clear_by_mesh": 22,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        -20,
+        80
+      ],
+      "solved_deg": {
+        "Hip Y": -20.0,
+        "Knee X": 80.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 27,
+      "clear_by_bounds": 64,
+      "clear_by_mesh": 22,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        0,
+        -80
+      ],
+      "solved_deg": {
+        "Hip Y": 0.0,
+        "Knee X": -80.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 22,
+      "clear_by_bounds": 69,
+      "clear_by_mesh": 17,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        0,
+        -60
+      ],
+      "solved_deg": {
+        "Hip Y": 0.0,
+        "Knee X": -60.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 22,
+      "clear_by_bounds": 69,
+      "clear_by_mesh": 17,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        0,
+        -40
+      ],
+      "solved_deg": {
+        "Hip Y": 0.0,
+        "Knee X": -40.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 22,
+      "clear_by_bounds": 69,
+      "clear_by_mesh": 17,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        0,
+        -20
+      ],
+      "solved_deg": {
+        "Hip Y": 0.0,
+        "Knee X": -20.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 22,
+      "clear_by_bounds": 69,
+      "clear_by_mesh": 17,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        0,
+        0
+      ],
+      "solved_deg": {
+        "Hip Y": 0.0,
+        "Knee X": 0.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 22,
+      "clear_by_bounds": 69,
+      "clear_by_mesh": 17,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        0,
+        20
+      ],
+      "solved_deg": {
+        "Hip Y": 0.0,
+        "Knee X": 20.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 22,
+      "clear_by_bounds": 69,
+      "clear_by_mesh": 17,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        0,
+        40
+      ],
+      "solved_deg": {
+        "Hip Y": 0.0,
+        "Knee X": 40.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 22,
+      "clear_by_bounds": 69,
+      "clear_by_mesh": 17,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        0,
+        60
+      ],
+      "solved_deg": {
+        "Hip Y": 0.0,
+        "Knee X": 60.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 22,
+      "clear_by_bounds": 69,
+      "clear_by_mesh": 17,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        0,
+        80
+      ],
+      "solved_deg": {
+        "Hip Y": 0.0,
+        "Knee X": 80.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 22,
+      "clear_by_bounds": 69,
+      "clear_by_mesh": 17,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        20,
+        -80
+      ],
+      "solved_deg": {
+        "Hip Y": 20.0,
+        "Knee X": -80.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 25,
+      "clear_by_bounds": 66,
+      "clear_by_mesh": 20,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        20,
+        -60
+      ],
+      "solved_deg": {
+        "Hip Y": 20.0,
+        "Knee X": -60.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 25,
+      "clear_by_bounds": 66,
+      "clear_by_mesh": 20,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        20,
+        -40
+      ],
+      "solved_deg": {
+        "Hip Y": 20.0,
+        "Knee X": -40.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 25,
+      "clear_by_bounds": 66,
+      "clear_by_mesh": 20,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        20,
+        -20
+      ],
+      "solved_deg": {
+        "Hip Y": 20.0,
+        "Knee X": -20.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 25,
+      "clear_by_bounds": 66,
+      "clear_by_mesh": 20,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        20,
+        0
+      ],
+      "solved_deg": {
+        "Hip Y": 20.0,
+        "Knee X": 0.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 25,
+      "clear_by_bounds": 66,
+      "clear_by_mesh": 20,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        20,
+        20
+      ],
+      "solved_deg": {
+        "Hip Y": 20.0,
+        "Knee X": 20.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 25,
+      "clear_by_bounds": 66,
+      "clear_by_mesh": 20,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        20,
+        40
+      ],
+      "solved_deg": {
+        "Hip Y": 20.0,
+        "Knee X": 40.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 25,
+      "clear_by_bounds": 66,
+      "clear_by_mesh": 20,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        20,
+        60
+      ],
+      "solved_deg": {
+        "Hip Y": 20.0,
+        "Knee X": 60.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 25,
+      "clear_by_bounds": 66,
+      "clear_by_mesh": 20,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        20,
+        80
+      ],
+      "solved_deg": {
+        "Hip Y": 20.0,
+        "Knee X": 80.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 25,
+      "clear_by_bounds": 66,
+      "clear_by_mesh": 20,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        40,
+        -80
+      ],
+      "solved_deg": {
+        "Hip Y": 40.0,
+        "Knee X": -80.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 27,
+      "clear_by_bounds": 64,
+      "clear_by_mesh": 22,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        40,
+        -60
+      ],
+      "solved_deg": {
+        "Hip Y": 40.0,
+        "Knee X": -60.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 26,
+      "clear_by_bounds": 65,
+      "clear_by_mesh": 21,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        40,
+        -40
+      ],
+      "solved_deg": {
+        "Hip Y": 40.0,
+        "Knee X": -40.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 27,
+      "clear_by_bounds": 64,
+      "clear_by_mesh": 22,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        40,
+        -20
+      ],
+      "solved_deg": {
+        "Hip Y": 40.0,
+        "Knee X": -20.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 26,
+      "clear_by_bounds": 65,
+      "clear_by_mesh": 21,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        40,
+        0
+      ],
+      "solved_deg": {
+        "Hip Y": 40.0,
+        "Knee X": 0.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 26,
+      "clear_by_bounds": 65,
+      "clear_by_mesh": 21,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        40,
+        20
+      ],
+      "solved_deg": {
+        "Hip Y": 40.0,
+        "Knee X": 20.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 26,
+      "clear_by_bounds": 65,
+      "clear_by_mesh": 21,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        40,
+        40
+      ],
+      "solved_deg": {
+        "Hip Y": 40.0,
+        "Knee X": 40.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 26,
+      "clear_by_bounds": 65,
+      "clear_by_mesh": 21,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        40,
+        60
+      ],
+      "solved_deg": {
+        "Hip Y": 40.0,
+        "Knee X": 60.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 26,
+      "clear_by_bounds": 65,
+      "clear_by_mesh": 21,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        40,
+        80
+      ],
+      "solved_deg": {
+        "Hip Y": 40.0,
+        "Knee X": 80.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 27,
+      "clear_by_bounds": 64,
+      "clear_by_mesh": 22,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        60,
+        -80
+      ],
+      "solved_deg": {
+        "Hip Y": 60.0,
+        "Knee X": -80.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 28,
+      "clear_by_bounds": 63,
+      "clear_by_mesh": 23,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        60,
+        -60
+      ],
+      "solved_deg": {
+        "Hip Y": 60.0,
+        "Knee X": -60.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 28,
+      "clear_by_bounds": 63,
+      "clear_by_mesh": 23,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        60,
+        -40
+      ],
+      "solved_deg": {
+        "Hip Y": 60.0,
+        "Knee X": -40.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 28,
+      "clear_by_bounds": 63,
+      "clear_by_mesh": 23,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        60,
+        -20
+      ],
+      "solved_deg": {
+        "Hip Y": 60.0,
+        "Knee X": -20.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 28,
+      "clear_by_bounds": 63,
+      "clear_by_mesh": 23,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        60,
+        0
+      ],
+      "solved_deg": {
+        "Hip Y": 60.0,
+        "Knee X": 0.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 28,
+      "clear_by_bounds": 63,
+      "clear_by_mesh": 23,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        60,
+        20
+      ],
+      "solved_deg": {
+        "Hip Y": 60.0,
+        "Knee X": 20.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 28,
+      "clear_by_bounds": 63,
+      "clear_by_mesh": 23,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        60,
+        40
+      ],
+      "solved_deg": {
+        "Hip Y": 60.0,
+        "Knee X": 40.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 28,
+      "clear_by_bounds": 63,
+      "clear_by_mesh": 23,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        60,
+        60
+      ],
+      "solved_deg": {
+        "Hip Y": 60.0,
+        "Knee X": 60.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 28,
+      "clear_by_bounds": 63,
+      "clear_by_mesh": 23,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        60,
+        80
+      ],
+      "solved_deg": {
+        "Hip Y": 60.0,
+        "Knee X": 80.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 28,
+      "clear_by_bounds": 63,
+      "clear_by_mesh": 23,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        80,
+        -80
+      ],
+      "solved_deg": {
+        "Hip Y": 80.0,
+        "Knee X": -80.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 26,
+      "clear_by_bounds": 65,
+      "clear_by_mesh": 21,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        80,
+        -60
+      ],
+      "solved_deg": {
+        "Hip Y": 80.0,
+        "Knee X": -60.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 26,
+      "clear_by_bounds": 65,
+      "clear_by_mesh": 21,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        80,
+        -40
+      ],
+      "solved_deg": {
+        "Hip Y": 80.0,
+        "Knee X": -40.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 26,
+      "clear_by_bounds": 65,
+      "clear_by_mesh": 21,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        80,
+        -20
+      ],
+      "solved_deg": {
+        "Hip Y": 80.0,
+        "Knee X": -20.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 26,
+      "clear_by_bounds": 65,
+      "clear_by_mesh": 21,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        80,
+        0
+      ],
+      "solved_deg": {
+        "Hip Y": 80.0,
+        "Knee X": 0.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 26,
+      "clear_by_bounds": 65,
+      "clear_by_mesh": 21,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        80,
+        20
+      ],
+      "solved_deg": {
+        "Hip Y": 80.0,
+        "Knee X": 20.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 26,
+      "clear_by_bounds": 65,
+      "clear_by_mesh": 21,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        80,
+        40
+      ],
+      "solved_deg": {
+        "Hip Y": 80.0,
+        "Knee X": 40.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 26,
+      "clear_by_bounds": 65,
+      "clear_by_mesh": 21,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        80,
+        60
+      ],
+      "solved_deg": {
+        "Hip Y": 80.0,
+        "Knee X": 60.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 26,
+      "clear_by_bounds": 65,
+      "clear_by_mesh": 21,
+      "exact_booleans": 5,
+      "intersections": []
+    },
+    {
+      "requested_deg": [
+        80,
+        80
+      ],
+      "solved_deg": {
+        "Hip Y": 80.0,
+        "Knee X": 80.0
+      },
+      "checked_all_pairs": true,
+      "candidate_pairs": 26,
+      "clear_by_bounds": 65,
+      "clear_by_mesh": 21,
+      "exact_booleans": 5,
+      "intersections": []
+    }
+  ]
+}

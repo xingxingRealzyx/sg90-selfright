@@ -1,0 +1,4030 @@
+{
+  "stl_coordinate_units": "millimetres",
+  "slicer": "PrusaSlicer-2.9.7 based on Slic3r (with GUI support)",
+  "pass": true,
+  "face_convention": "Native outward face against bed; p_print = R p_native + translation_mm.",
+  "scope": "Generic 0.4 mm nozzle / 0.20 mm layers. Tested toolpaths, not a physical print.",
+  "parts": {
+    "base": {
+      "pass": true,
+      "file": "stl/base.stl",
+      "source": "stl-native/base.stl",
+      "source_sha256": "2f418aebaa36e0747124f5caeeaa3f6472ecc6ceb1697d01849de0fb607775b5",
+      "material": "PETG",
+      "native_volume_mm3": 20425.502,
+      "native_extents_mm": [
+        56.08,
+        56.08,
+        55.731
+      ],
+      "profile": {
+        "layer-height": ".20",
+        "first-layer-height": ".20",
+        "nozzle-diameter": ".40",
+        "filament-diameter": "1.75",
+        "filament-density": "1.27",
+        "temperature": "235",
+        "first-layer-temperature": "240",
+        "bed-temperature": "75",
+        "first-layer-bed-temperature": "80",
+        "perimeters": "3",
+        "top-solid-layers": "4",
+        "bottom-solid-layers": "4",
+        "fill-density": "15%",
+        "skirts": "0",
+        "brim-width": "0",
+        "perimeter-speed": "40",
+        "external-perimeter-speed": "30",
+        "threads": "2"
+      },
+      "mesh": {
+        "sha256": "cd13df7dc9a1472f18b391135e48a54d7c101fcd9fd7ef7d2999292addd965fa",
+        "triangles": 107400,
+        "components": 1,
+        "watertight": true,
+        "consistent_winding": true,
+        "nonmanifold_or_boundary_edges": 0,
+        "degenerate_triangles": 0,
+        "solid_volume_mm3": 20425.501,
+        "extents_mm": [
+          56.08,
+          56.08,
+          55.731
+        ],
+        "lowest_z_mm": 0.0,
+        "source_extents_mm": [
+          56.08035087585449,
+          56.08018112182617,
+          55.73091506958008
+        ],
+        "matches_design_within_0.15_mm": true
+      },
+      "checks": {
+        "source_unchanged_through_slice": true,
+        "closed_single_shell": true,
+        "valid_edges_and_triangles": true,
+        "rigid_transform_keeps_mm_scale": true,
+        "part_extrudes_every_model_layer": true,
+        "positive_part_toolpaths": true,
+        "selected_slice_warning_free": true
+      },
+      "preferred_orientation": "-Z",
+      "selected": {
+        "native_face_down": "-Z",
+        "support_enabled": true,
+        "brim_mm": 0.0,
+        "bed_section_at_0.1mm_mm2": 785.88,
+        "bed_contact_fraction": 0.25,
+        "downward_overhang_projection_mm2": 2746.94,
+        "mesh_transform": {
+          "assembly_to_print_R": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "translation_mm": [
+            28.04017448425293,
+            28.03995704650879,
+            -2.0
+          ],
+          "size_mm": [
+            56.08035087585449,
+            56.08018112182617,
+            55.73091506958008
+          ],
+          "triangles": 107400
+        },
+        "without_support": {
+          "layers": 279,
+          "layers_with_part_extrusion": 279,
+          "part_xy_extrusions": 113370,
+          "support_xy_extrusions": 0,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 55.8,
+          "filament_cm3_including_support": 15.45,
+          "filament_g_including_support": 19.62,
+          "slicer_warnings": [
+            "Detected print stability issues: base.stl Collapsing overhang, Loose extrusions, Long bridging extrusions Consider enabling supports."
+          ]
+        },
+        "selected_settings_slice": {
+          "layers": 356,
+          "layers_with_part_extrusion": 279,
+          "part_xy_extrusions": 113370,
+          "support_xy_extrusions": 21708,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 55.8,
+          "filament_cm3_including_support": 22.65,
+          "filament_g_including_support": 28.76,
+          "slicer_warnings": []
+        }
+      },
+      "other_directions": [
+        {
+          "native_face_down": "+Z",
+          "support_enabled": true,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 10.79,
+          "bed_contact_fraction": 0.003,
+          "downward_overhang_projection_mm2": 2820.48,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            ],
+            "translation_mm": [
+              28.04017448425293,
+              28.040224075317383,
+              57.73091506958008
+            ],
+            "size_mm": [
+              56.08035087585449,
+              56.08018112182617,
+              55.73091506958008
+            ],
+            "triangles": 107400
+          },
+          "without_support": {
+            "layers": 279,
+            "layers_with_part_extrusion": 279,
+            "part_xy_extrusions": 117876,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 55.8,
+            "filament_cm3_including_support": 15.69,
+            "filament_g_including_support": 19.93,
+            "slicer_warnings": [
+              "Detected print stability issues: base.stl Floating bridge anchors, Low bed adhesion, Loose extrusions, Long bridging extrusions Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 345,
+            "layers_with_part_extrusion": 279,
+            "part_xy_extrusions": 117876,
+            "support_xy_extrusions": 49194,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 55.8,
+            "filament_cm3_including_support": 41.86,
+            "filament_g_including_support": 53.16,
+            "slicer_warnings": []
+          }
+        },
+        {
+          "native_face_down": "+X",
+          "support_enabled": true,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 58.57,
+          "bed_contact_fraction": 0.019,
+          "downward_overhang_projection_mm2": 2265.91,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              -2.0,
+              28.03995704650879,
+              28.040176391601562
+            ],
+            "size_mm": [
+              55.73091506958008,
+              56.08018112182617,
+              56.08035087585449
+            ],
+            "triangles": 107400
+          },
+          "without_support": {
+            "layers": 280,
+            "layers_with_part_extrusion": 280,
+            "part_xy_extrusions": 135461,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 56.0,
+            "filament_cm3_including_support": 16.88,
+            "filament_g_including_support": 21.44,
+            "slicer_warnings": [
+              "Detected print stability issues: base.stl Floating bridge anchors, Low bed adhesion, Loose extrusions, Long bridging extrusions Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 333,
+            "layers_with_part_extrusion": 280,
+            "part_xy_extrusions": 135461,
+            "support_xy_extrusions": 34970,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 56.0,
+            "filament_cm3_including_support": 28.34,
+            "filament_g_including_support": 35.99,
+            "slicer_warnings": []
+          }
+        },
+        {
+          "native_face_down": "-X",
+          "support_enabled": true,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 58.59,
+          "bed_contact_fraction": 0.019,
+          "downward_overhang_projection_mm2": 2265.47,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              57.73091506958008,
+              28.03995704650879,
+              28.04017448425293
+            ],
+            "size_mm": [
+              55.73091506958008,
+              56.08018112182617,
+              56.08035087585449
+            ],
+            "triangles": 107400
+          },
+          "without_support": {
+            "layers": 280,
+            "layers_with_part_extrusion": 280,
+            "part_xy_extrusions": 134781,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 56.0,
+            "filament_cm3_including_support": 16.83,
+            "filament_g_including_support": 21.38,
+            "slicer_warnings": [
+              "Detected print stability issues: base.stl Floating bridge anchors, Low bed adhesion, Loose extrusions, Long bridging extrusions Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 335,
+            "layers_with_part_extrusion": 280,
+            "part_xy_extrusions": 134781,
+            "support_xy_extrusions": 34139,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 56.0,
+            "filament_cm3_including_support": 28.24,
+            "filament_g_including_support": 35.87,
+            "slicer_warnings": []
+          }
+        },
+        {
+          "native_face_down": "+Y",
+          "support_enabled": true,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 58.71,
+          "bed_contact_fraction": 0.019,
+          "downward_overhang_projection_mm2": 1129.88,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              28.04017448425293,
+              -2.0,
+              28.040224075317383
+            ],
+            "size_mm": [
+              56.08035087585449,
+              55.73091506958008,
+              56.08018112182617
+            ],
+            "triangles": 107400
+          },
+          "without_support": {
+            "layers": 280,
+            "layers_with_part_extrusion": 280,
+            "part_xy_extrusions": 155990,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 56.0,
+            "filament_cm3_including_support": 16.53,
+            "filament_g_including_support": 21.0,
+            "slicer_warnings": [
+              "Detected print stability issues: base.stl Floating object part, Floating bridge anchors, Low bed adhesion, Loose extrusions, Long bridging extrusions Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 363,
+            "layers_with_part_extrusion": 280,
+            "part_xy_extrusions": 155990,
+            "support_xy_extrusions": 28382,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 56.0,
+            "filament_cm3_including_support": 24.72,
+            "filament_g_including_support": 31.39,
+            "slicer_warnings": []
+          }
+        },
+        {
+          "native_face_down": "-Y",
+          "support_enabled": true,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 57.85,
+          "bed_contact_fraction": 0.019,
+          "downward_overhang_projection_mm2": 1216.22,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              28.04017448425293,
+              57.73091506958008,
+              28.03995704650879
+            ],
+            "size_mm": [
+              56.08035087585449,
+              55.73091506958008,
+              56.08018112182617
+            ],
+            "triangles": 107400
+          },
+          "without_support": {
+            "layers": 280,
+            "layers_with_part_extrusion": 280,
+            "part_xy_extrusions": 155799,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 56.0,
+            "filament_cm3_including_support": 16.57,
+            "filament_g_including_support": 21.05,
+            "slicer_warnings": [
+              "Detected print stability issues: base.stl Floating bridge anchors, Low bed adhesion, Loose extrusions, Long bridging extrusions Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 367,
+            "layers_with_part_extrusion": 280,
+            "part_xy_extrusions": 155799,
+            "support_xy_extrusions": 31702,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 56.0,
+            "filament_cm3_including_support": 25.27,
+            "filament_g_including_support": 32.09,
+            "slicer_warnings": []
+          }
+        }
+      ],
+      "native_manifest": {
+        "name": "base",
+        "material": "PETG",
+        "quantity": 1,
+        "finish": "porcelain"
+      }
+    },
+    "middle_link": {
+      "pass": true,
+      "file": "stl/middle_link.stl",
+      "source": "stl-native/middle_link.stl",
+      "source_sha256": "ce5977b34d98ced0c82df5a7429b92fb2ae4852e144a7da0d13d2cbf9ecb0bd9",
+      "material": "PETG",
+      "native_volume_mm3": 7072.734,
+      "native_extents_mm": [
+        24.15,
+        27.12,
+        75.529
+      ],
+      "profile": {
+        "layer-height": ".20",
+        "first-layer-height": ".20",
+        "nozzle-diameter": ".40",
+        "filament-diameter": "1.75",
+        "filament-density": "1.27",
+        "temperature": "235",
+        "first-layer-temperature": "240",
+        "bed-temperature": "75",
+        "first-layer-bed-temperature": "80",
+        "perimeters": "3",
+        "top-solid-layers": "4",
+        "bottom-solid-layers": "4",
+        "fill-density": "15%",
+        "skirts": "0",
+        "brim-width": "0",
+        "perimeter-speed": "40",
+        "external-perimeter-speed": "30",
+        "threads": "2"
+      },
+      "mesh": {
+        "sha256": "0fed67ca2913ed7666b4249384b099b565211899dfe3bf9a812789eb990a580b",
+        "triangles": 50294,
+        "components": 1,
+        "watertight": true,
+        "consistent_winding": true,
+        "nonmanifold_or_boundary_edges": 0,
+        "degenerate_triangles": 0,
+        "solid_volume_mm3": 7072.735,
+        "extents_mm": [
+          75.529,
+          27.12,
+          24.15
+        ],
+        "lowest_z_mm": 0.0,
+        "source_extents_mm": [
+          75.52937698364258,
+          27.119925498962402,
+          24.149999618530273
+        ],
+        "matches_design_within_0.15_mm": true
+      },
+      "checks": {
+        "source_unchanged_through_slice": true,
+        "closed_single_shell": true,
+        "valid_edges_and_triangles": true,
+        "rigid_transform_keeps_mm_scale": true,
+        "part_extrudes_every_model_layer": true,
+        "positive_part_toolpaths": true,
+        "selected_slice_warning_free": true
+      },
+      "preferred_orientation": "+X",
+      "selected": {
+        "native_face_down": "+X",
+        "support_enabled": true,
+        "brim_mm": 0.0,
+        "bed_section_at_0.1mm_mm2": 549.57,
+        "bed_contact_fraction": 0.268,
+        "downward_overhang_projection_mm2": 173.61,
+        "mesh_transform": {
+          "assembly_to_print_R": [
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -1.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "translation_mm": [
+            -32.20000076293945,
+            10.519925117492676,
+            10.699999809265137
+          ],
+          "size_mm": [
+            75.52937698364258,
+            27.119925498962402,
+            24.149999618530273
+          ],
+          "triangles": 50294
+        },
+        "without_support": {
+          "layers": 121,
+          "layers_with_part_extrusion": 121,
+          "part_xy_extrusions": 63050,
+          "support_xy_extrusions": 0,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 24.2,
+          "filament_cm3_including_support": 6.98,
+          "filament_g_including_support": 8.87,
+          "slicer_warnings": [
+            "Detected print stability issues: middle_link.stl Floating object part Consider enabling supports."
+          ]
+        },
+        "selected_settings_slice": {
+          "layers": 143,
+          "layers_with_part_extrusion": 121,
+          "part_xy_extrusions": 63050,
+          "support_xy_extrusions": 5486,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 24.2,
+          "filament_cm3_including_support": 8.08,
+          "filament_g_including_support": 10.26,
+          "slicer_warnings": []
+        }
+      },
+      "other_directions": [
+        {
+          "native_face_down": "-Z",
+          "support_enabled": true,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 9.33,
+          "bed_contact_fraction": 0.014,
+          "downward_overhang_projection_mm2": 1009.71,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "translation_mm": [
+              13.449999809265137,
+              10.519925117492676,
+              -32.20000076293945
+            ],
+            "size_mm": [
+              24.149999618530273,
+              27.119925498962402,
+              75.52937698364258
+            ],
+            "triangles": 50294
+          },
+          "without_support": {
+            "layers": 378,
+            "layers_with_part_extrusion": 378,
+            "part_xy_extrusions": 59185,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 75.6,
+            "filament_cm3_including_support": 7.0,
+            "filament_g_including_support": 8.89,
+            "slicer_warnings": [
+              "Detected print stability issues: middle_link.stl Collapsing overhang, Low bed adhesion, Loose extrusions Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 476,
+            "layers_with_part_extrusion": 378,
+            "part_xy_extrusions": 59185,
+            "support_xy_extrusions": 28437,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 75.6,
+            "filament_cm3_including_support": 15.84,
+            "filament_g_including_support": 20.11,
+            "slicer_warnings": []
+          }
+        },
+        {
+          "native_face_down": "+Z",
+          "support_enabled": true,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 11.28,
+          "bed_contact_fraction": 0.017,
+          "downward_overhang_projection_mm2": 959.12,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            ],
+            "translation_mm": [
+              13.449999809265137,
+              16.600000381469727,
+              107.72937774658203
+            ],
+            "size_mm": [
+              24.149999618530273,
+              27.119925498962402,
+              75.52937698364258
+            ],
+            "triangles": 50294
+          },
+          "without_support": {
+            "layers": 378,
+            "layers_with_part_extrusion": 378,
+            "part_xy_extrusions": 59262,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 75.6,
+            "filament_cm3_including_support": 6.96,
+            "filament_g_including_support": 8.83,
+            "slicer_warnings": [
+              "Detected print stability issues: middle_link.stl Floating bridge anchors, Low bed adhesion, Loose extrusions Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 460,
+            "layers_with_part_extrusion": 378,
+            "part_xy_extrusions": 59262,
+            "support_xy_extrusions": 24829,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 75.6,
+            "filament_cm3_including_support": 12.36,
+            "filament_g_including_support": 15.69,
+            "slicer_warnings": []
+          }
+        },
+        {
+          "native_face_down": "-X",
+          "support_enabled": true,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 160.08,
+          "bed_contact_fraction": 0.078,
+          "downward_overhang_projection_mm2": 631.48,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              107.72937774658203,
+              10.519925117492676,
+              13.449999809265137
+            ],
+            "size_mm": [
+              75.52937698364258,
+              27.119925498962402,
+              24.149999618530273
+            ],
+            "triangles": 50294
+          },
+          "without_support": {
+            "layers": 121,
+            "layers_with_part_extrusion": 121,
+            "part_xy_extrusions": 62605,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 24.2,
+            "filament_cm3_including_support": 7.04,
+            "filament_g_including_support": 8.94,
+            "slicer_warnings": [
+              "Detected print stability issues: middle_link.stl Floating object part, Floating bridge anchors, Low bed adhesion, Loose extrusions, Long bridging extrusions Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 148,
+            "layers_with_part_extrusion": 121,
+            "part_xy_extrusions": 62605,
+            "support_xy_extrusions": 12682,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 24.2,
+            "filament_cm3_including_support": 10.01,
+            "filament_g_including_support": 12.71,
+            "slicer_warnings": []
+          }
+        },
+        {
+          "native_face_down": "+Y",
+          "support_enabled": true,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 311.47,
+          "bed_contact_fraction": 0.171,
+          "downward_overhang_projection_mm2": 1664.74,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              13.449999809265137,
+              -32.20000076293945,
+              16.600000381469727
+            ],
+            "size_mm": [
+              24.149999618530273,
+              75.52937698364258,
+              27.119925498962402
+            ],
+            "triangles": 50294
+          },
+          "without_support": {
+            "layers": 136,
+            "layers_with_part_extrusion": 136,
+            "part_xy_extrusions": 53693,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 27.2,
+            "filament_cm3_including_support": 7.09,
+            "filament_g_including_support": 9.0,
+            "slicer_warnings": [
+              "Detected print stability issues: middle_link.stl Floating object part, Floating bridge anchors, Low bed adhesion, Loose extrusions, Long bridging extrusions Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 143,
+            "layers_with_part_extrusion": 136,
+            "part_xy_extrusions": 53693,
+            "support_xy_extrusions": 22351,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 27.2,
+            "filament_cm3_including_support": 12.0,
+            "filament_g_including_support": 15.23,
+            "slicer_warnings": []
+          }
+        },
+        {
+          "native_face_down": "-Y",
+          "support_enabled": true,
+          "brim_mm": 0.0,
+          "bed_section_at_0.1mm_mm2": 108.54,
+          "bed_contact_fraction": 0.06,
+          "downward_overhang_projection_mm2": 1659.21,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              13.449999809265137,
+              107.72937774658203,
+              10.519925117492676
+            ],
+            "size_mm": [
+              24.149999618530273,
+              75.52937698364258,
+              27.119925498962402
+            ],
+            "triangles": 50294
+          },
+          "without_support": {
+            "layers": 136,
+            "layers_with_part_extrusion": 136,
+            "part_xy_extrusions": 53686,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 27.2,
+            "filament_cm3_including_support": 7.0,
+            "filament_g_including_support": 8.89,
+            "slicer_warnings": [
+              "Detected print stability issues: middle_link.stl Floating bridge anchors, Loose extrusions, Long bridging extrusions Consider enabling supports."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 145,
+            "layers_with_part_extrusion": 136,
+            "part_xy_extrusions": 53686,
+            "support_xy_extrusions": 29036,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 27.2,
+            "filament_cm3_including_support": 13.76,
+            "filament_g_including_support": 17.48,
+            "slicer_warnings": []
+          }
+        }
+      ],
+      "native_manifest": {
+        "name": "middle_link",
+        "material": "PETG",
+        "quantity": 1,
+        "finish": "porcelain"
+      }
+    },
+    "top_link": {
+      "pass": true,
+      "file": "stl/top_link.stl",
+      "source": "stl-native/top_link.stl",
+      "source_sha256": "05c5f05a05737f5352c6fe947f55a404e2f531a48428c905d80f92a412304d1d",
+      "material": "PETG",
+      "native_volume_mm3": 5474.414,
+      "native_extents_mm": [
+        24.575,
+        24.4,
+        62.6
+      ],
+      "profile": {
+        "layer-height": ".20",
+        "first-layer-height": ".20",
+        "nozzle-diameter": ".40",
+        "filament-diameter": "1.75",
+        "filament-density": "1.27",
+        "temperature": "235",
+        "first-layer-temperature": "240",
+        "bed-temperature": "75",
+        "first-layer-bed-temperature": "80",
+        "perimeters": "3",
+        "top-solid-layers": "4",
+        "bottom-solid-layers": "4",
+        "fill-density": "15%",
+        "skirts": "0",
+        "brim-width": "0",
+        "perimeter-speed": "40",
+        "external-perimeter-speed": "30",
+        "threads": "2"
+      },
+      "mesh": {
+        "sha256": "ae5dd8332094d9058895b4d130a912e8bcdcc9fa70b7ec77f2257a43ec51a5d3",
+        "triangles": 32838,
+        "components": 1,
+        "watertight": true,
+        "consistent_winding": true,
+        "nonmanifold_or_boundary_edges": 0,
+        "degenerate_triangles": 0,
+        "solid_volume_mm3": 5474.414,
+        "extents_mm": [
+          62.6,
+          24.4,
+          24.575
+        ],
+        "lowest_z_mm": 0.0,
+        "source_extents_mm": [
+          62.600006103515625,
+          24.399999618530273,
+          24.575000286102295
+        ],
+        "matches_design_within_0.15_mm": true
+      },
+      "checks": {
+        "source_unchanged_through_slice": true,
+        "closed_single_shell": true,
+        "valid_edges_and_triangles": true,
+        "rigid_transform_keeps_mm_scale": true,
+        "part_extrudes_every_model_layer": true,
+        "positive_part_toolpaths": true,
+        "selected_slice_warning_free": true
+      },
+      "preferred_orientation": "+X",
+      "selected": {
+        "native_face_down": "+X",
+        "support_enabled": true,
+        "brim_mm": 3.0,
+        "bed_section_at_0.1mm_mm2": 324.22,
+        "bed_contact_fraction": 0.212,
+        "downward_overhang_projection_mm2": 438.19,
+        "mesh_transform": {
+          "assembly_to_print_R": [
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -1.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "translation_mm": [
+            -82.19999694824219,
+            12.199999809265137,
+            16.600000381469727
+          ],
+          "size_mm": [
+            62.600006103515625,
+            24.399999618530273,
+            24.575000286102295
+          ],
+          "triangles": 32838
+        },
+        "without_support": {
+          "layers": 123,
+          "layers_with_part_extrusion": 123,
+          "part_xy_extrusions": 35502,
+          "support_xy_extrusions": 0,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 24.6,
+          "filament_cm3_including_support": 3.55,
+          "filament_g_including_support": 4.5,
+          "slicer_warnings": [
+            "Detected print stability issues: top_link.stl Floating object part, Low bed adhesion Consider enabling supports. Also consider enabling brim."
+          ]
+        },
+        "selected_settings_slice": {
+          "layers": 133,
+          "layers_with_part_extrusion": 123,
+          "part_xy_extrusions": 35502,
+          "support_xy_extrusions": 6408,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 24.6,
+          "filament_cm3_including_support": 5.74,
+          "filament_g_including_support": 7.29,
+          "slicer_warnings": []
+        }
+      },
+      "other_directions": [
+        {
+          "native_face_down": "-Z",
+          "support_enabled": false,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 9.35,
+          "bed_contact_fraction": 0.016,
+          "downward_overhang_projection_mm2": 289.96,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "translation_mm": [
+              7.974999904632568,
+              12.199999809265137,
+              -82.19999694824219
+            ],
+            "size_mm": [
+              24.575000286102295,
+              24.399999618530273,
+              62.600006103515625
+            ],
+            "triangles": 32838
+          },
+          "without_support": {
+            "layers": 313,
+            "layers_with_part_extrusion": 313,
+            "part_xy_extrusions": 31721,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 62.6,
+            "filament_cm3_including_support": 4.21,
+            "filament_g_including_support": 5.34,
+            "slicer_warnings": [
+              "Detected print stability issues: top_link.stl Low bed adhesion Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 313,
+            "layers_with_part_extrusion": 313,
+            "part_xy_extrusions": 31721,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 62.6,
+            "filament_cm3_including_support": 4.22,
+            "filament_g_including_support": 5.36,
+            "slicer_warnings": [
+              "Detected print stability issues: top_link.stl Low bed adhesion Consider enabling supports."
+            ]
+          }
+        },
+        {
+          "native_face_down": "+Z",
+          "support_enabled": true,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 35.55,
+          "bed_contact_fraction": 0.059,
+          "downward_overhang_projection_mm2": 150.38,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            ],
+            "translation_mm": [
+              7.974999904632568,
+              12.199999809265137,
+              144.8000030517578
+            ],
+            "size_mm": [
+              24.575000286102295,
+              24.399999618530273,
+              62.600006103515625
+            ],
+            "triangles": 32838
+          },
+          "without_support": {
+            "layers": 313,
+            "layers_with_part_extrusion": 313,
+            "part_xy_extrusions": 31794,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 62.6,
+            "filament_cm3_including_support": 4.21,
+            "filament_g_including_support": 5.34,
+            "slicer_warnings": [
+              "Detected print stability issues: top_link.stl Floating bridge anchors, Low bed adhesion Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 410,
+            "layers_with_part_extrusion": 313,
+            "part_xy_extrusions": 31794,
+            "support_xy_extrusions": 5631,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 62.6,
+            "filament_cm3_including_support": 5.6,
+            "filament_g_including_support": 7.11,
+            "slicer_warnings": []
+          }
+        },
+        {
+          "native_face_down": "-X",
+          "support_enabled": true,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 2.59,
+          "bed_contact_fraction": 0.002,
+          "downward_overhang_projection_mm2": 676.66,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              144.8000030517578,
+              12.199999809265137,
+              7.974999904632568
+            ],
+            "size_mm": [
+              62.600006103515625,
+              24.399999618530273,
+              24.575000286102295
+            ],
+            "triangles": 32838
+          },
+          "without_support": {
+            "layers": 123,
+            "layers_with_part_extrusion": 123,
+            "part_xy_extrusions": 35301,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 24.6,
+            "filament_cm3_including_support": 3.57,
+            "filament_g_including_support": 4.53,
+            "slicer_warnings": [
+              "Detected print stability issues: top_link.stl Floating object part, Floating bridge anchors, Low bed adhesion, Loose extrusions, Long bridging extrusions Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 165,
+            "layers_with_part_extrusion": 123,
+            "part_xy_extrusions": 35301,
+            "support_xy_extrusions": 8050,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 24.6,
+            "filament_cm3_including_support": 6.92,
+            "filament_g_including_support": 8.79,
+            "slicer_warnings": []
+          }
+        },
+        {
+          "native_face_down": "+Y",
+          "support_enabled": true,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 24.56,
+          "bed_contact_fraction": 0.016,
+          "downward_overhang_projection_mm2": 371.61,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              7.974999904632568,
+              -82.19999694824219,
+              12.199999809265137
+            ],
+            "size_mm": [
+              24.575000286102295,
+              62.600006103515625,
+              24.399999618530273
+            ],
+            "triangles": 32838
+          },
+          "without_support": {
+            "layers": 122,
+            "layers_with_part_extrusion": 122,
+            "part_xy_extrusions": 41451,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 24.4,
+            "filament_cm3_including_support": 3.86,
+            "filament_g_including_support": 4.9,
+            "slicer_warnings": [
+              "Detected print stability issues: top_link.stl Floating object part, Floating bridge anchors, Low bed adhesion, Loose extrusions Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 139,
+            "layers_with_part_extrusion": 122,
+            "part_xy_extrusions": 41451,
+            "support_xy_extrusions": 8503,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 24.4,
+            "filament_cm3_including_support": 5.78,
+            "filament_g_including_support": 7.34,
+            "slicer_warnings": []
+          }
+        },
+        {
+          "native_face_down": "-Y",
+          "support_enabled": true,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 24.56,
+          "bed_contact_fraction": 0.016,
+          "downward_overhang_projection_mm2": 371.55,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              7.974999904632568,
+              144.8000030517578,
+              12.199999809265137
+            ],
+            "size_mm": [
+              24.575000286102295,
+              62.600006103515625,
+              24.399999618530273
+            ],
+            "triangles": 32838
+          },
+          "without_support": {
+            "layers": 122,
+            "layers_with_part_extrusion": 122,
+            "part_xy_extrusions": 40838,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 24.4,
+            "filament_cm3_including_support": 3.83,
+            "filament_g_including_support": 4.86,
+            "slicer_warnings": [
+              "Detected print stability issues: top_link.stl Floating object part, Floating bridge anchors, Low bed adhesion, Loose extrusions Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 131,
+            "layers_with_part_extrusion": 122,
+            "part_xy_extrusions": 40838,
+            "support_xy_extrusions": 8591,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 24.4,
+            "filament_cm3_including_support": 5.75,
+            "filament_g_including_support": 7.3,
+            "slicer_warnings": []
+          }
+        }
+      ],
+      "native_manifest": {
+        "name": "top_link",
+        "material": "PETG",
+        "quantity": 1,
+        "finish": "porcelain"
+      }
+    },
+    "sole": {
+      "pass": true,
+      "file": "stl/sole.stl",
+      "source": "stl-native/sole.stl",
+      "source_sha256": "35fb800ed118c2027865126f141581badbf61f8606b444acc696be4490bdd925",
+      "material": "TPU 95A",
+      "native_volume_mm3": 5746.031,
+      "native_extents_mm": [
+        55.542,
+        55.542,
+        2.0
+      ],
+      "profile": {
+        "layer-height": ".20",
+        "first-layer-height": ".20",
+        "nozzle-diameter": ".40",
+        "filament-diameter": "1.75",
+        "filament-density": "1.21",
+        "temperature": "225",
+        "first-layer-temperature": "225",
+        "bed-temperature": "50",
+        "first-layer-bed-temperature": "50",
+        "perimeters": "3",
+        "top-solid-layers": "4",
+        "bottom-solid-layers": "4",
+        "fill-density": "15%",
+        "skirts": "0",
+        "brim-width": "0",
+        "perimeter-speed": "20",
+        "external-perimeter-speed": "16",
+        "threads": "2",
+        "infill-speed": "22"
+      },
+      "mesh": {
+        "sha256": "e82c069122841ef0a00438d00f84827e04a5b1740a939e0fd3e88532359567df",
+        "triangles": 24188,
+        "components": 1,
+        "watertight": true,
+        "consistent_winding": true,
+        "nonmanifold_or_boundary_edges": 0,
+        "degenerate_triangles": 0,
+        "solid_volume_mm3": 5746.031,
+        "extents_mm": [
+          55.542,
+          55.542,
+          2.0
+        ],
+        "lowest_z_mm": 0.0,
+        "source_extents_mm": [
+          55.542240142822266,
+          55.542240142822266,
+          2.000000000000007
+        ],
+        "matches_design_within_0.15_mm": true
+      },
+      "checks": {
+        "source_unchanged_through_slice": true,
+        "closed_single_shell": true,
+        "valid_edges_and_triangles": true,
+        "rigid_transform_keeps_mm_scale": true,
+        "part_extrudes_every_model_layer": true,
+        "positive_part_toolpaths": true,
+        "selected_slice_warning_free": true
+      },
+      "preferred_orientation": "+Z",
+      "selected": {
+        "native_face_down": "+Z",
+        "support_enabled": false,
+        "brim_mm": 0.0,
+        "bed_section_at_0.1mm_mm2": 2893.44,
+        "bed_contact_fraction": 0.938,
+        "downward_overhang_projection_mm2": 0.0,
+        "mesh_transform": {
+          "assembly_to_print_R": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "translation_mm": [
+            27.771120071411133,
+            27.771120071411133,
+            2.0
+          ],
+          "size_mm": [
+            55.542240142822266,
+            55.542240142822266,
+            2.000000000000007
+          ],
+          "triangles": 24188
+        },
+        "without_support": {
+          "layers": 10,
+          "layers_with_part_extrusion": 10,
+          "part_xy_extrusions": 11590,
+          "support_xy_extrusions": 0,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 2.0,
+          "filament_cm3_including_support": 5.15,
+          "filament_g_including_support": 6.23,
+          "slicer_warnings": []
+        },
+        "selected_settings_slice": {
+          "layers": 10,
+          "layers_with_part_extrusion": 10,
+          "part_xy_extrusions": 11590,
+          "support_xy_extrusions": 0,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 2.0,
+          "filament_cm3_including_support": 5.15,
+          "filament_g_including_support": 6.23,
+          "slicer_warnings": []
+        }
+      },
+      "other_directions": [
+        {
+          "native_face_down": "-Z",
+          "support_enabled": false,
+          "brim_mm": 0.0,
+          "bed_section_at_0.1mm_mm2": 2677.04,
+          "bed_contact_fraction": 0.868,
+          "downward_overhang_projection_mm2": 83.69,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "translation_mm": [
+              27.771120071411133,
+              27.771120071411133,
+              7.037756624895435e-15
+            ],
+            "size_mm": [
+              55.542240142822266,
+              55.542240142822266,
+              2.000000000000007
+            ],
+            "triangles": 24188
+          },
+          "without_support": {
+            "layers": 10,
+            "layers_with_part_extrusion": 10,
+            "part_xy_extrusions": 11553,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 2.0,
+            "filament_cm3_including_support": 5.16,
+            "filament_g_including_support": 6.25,
+            "slicer_warnings": []
+          },
+          "selected_settings_slice": {
+            "layers": 10,
+            "layers_with_part_extrusion": 10,
+            "part_xy_extrusions": 11553,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 2.0,
+            "filament_cm3_including_support": 5.16,
+            "filament_g_including_support": 6.25,
+            "slicer_warnings": []
+          }
+        },
+        {
+          "native_face_down": "+X",
+          "support_enabled": false,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 24.4,
+          "bed_contact_fraction": 0.22,
+          "downward_overhang_projection_mm2": 23.27,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              7.037756624895435e-15,
+              27.771120071411133,
+              27.771120071411133
+            ],
+            "size_mm": [
+              2.000000000000007,
+              55.542240142822266,
+              55.542240142822266
+            ],
+            "triangles": 24188
+          },
+          "without_support": {
+            "layers": 278,
+            "layers_with_part_extrusion": 278,
+            "part_xy_extrusions": 8518,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 55.6,
+            "filament_cm3_including_support": 5.6,
+            "filament_g_including_support": 6.78,
+            "slicer_warnings": [
+              "Detected print stability issues: sole.stl Low bed adhesion Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 278,
+            "layers_with_part_extrusion": 278,
+            "part_xy_extrusions": 8518,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 55.6,
+            "filament_cm3_including_support": 5.64,
+            "filament_g_including_support": 6.83,
+            "slicer_warnings": [
+              "Detected print stability issues: sole.stl Low bed adhesion Consider enabling supports."
+            ]
+          }
+        },
+        {
+          "native_face_down": "-X",
+          "support_enabled": false,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 24.4,
+          "bed_contact_fraction": 0.22,
+          "downward_overhang_projection_mm2": 22.55,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              2.0,
+              27.771120071411133,
+              27.771120071411133
+            ],
+            "size_mm": [
+              2.000000000000007,
+              55.542240142822266,
+              55.542240142822266
+            ],
+            "triangles": 24188
+          },
+          "without_support": {
+            "layers": 278,
+            "layers_with_part_extrusion": 278,
+            "part_xy_extrusions": 8829,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 55.6,
+            "filament_cm3_including_support": 5.6,
+            "filament_g_including_support": 6.78,
+            "slicer_warnings": [
+              "Detected print stability issues: sole.stl Low bed adhesion Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 278,
+            "layers_with_part_extrusion": 278,
+            "part_xy_extrusions": 8829,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 55.6,
+            "filament_cm3_including_support": 5.64,
+            "filament_g_including_support": 6.83,
+            "slicer_warnings": [
+              "Detected print stability issues: sole.stl Low bed adhesion Consider enabling supports."
+            ]
+          }
+        },
+        {
+          "native_face_down": "+Y",
+          "support_enabled": false,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 24.4,
+          "bed_contact_fraction": 0.22,
+          "downward_overhang_projection_mm2": 22.74,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              27.771120071411133,
+              7.037756624895435e-15,
+              27.771120071411133
+            ],
+            "size_mm": [
+              55.542240142822266,
+              2.000000000000007,
+              55.542240142822266
+            ],
+            "triangles": 24188
+          },
+          "without_support": {
+            "layers": 278,
+            "layers_with_part_extrusion": 278,
+            "part_xy_extrusions": 8443,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 55.6,
+            "filament_cm3_including_support": 5.6,
+            "filament_g_including_support": 6.78,
+            "slicer_warnings": [
+              "Detected print stability issues: sole.stl Low bed adhesion Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 278,
+            "layers_with_part_extrusion": 278,
+            "part_xy_extrusions": 8443,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 55.6,
+            "filament_cm3_including_support": 5.64,
+            "filament_g_including_support": 6.83,
+            "slicer_warnings": [
+              "Detected print stability issues: sole.stl Low bed adhesion Consider enabling supports."
+            ]
+          }
+        },
+        {
+          "native_face_down": "-Y",
+          "support_enabled": false,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 24.41,
+          "bed_contact_fraction": 0.22,
+          "downward_overhang_projection_mm2": 22.98,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              27.771120071411133,
+              2.0,
+              27.771120071411133
+            ],
+            "size_mm": [
+              55.542240142822266,
+              2.000000000000007,
+              55.542240142822266
+            ],
+            "triangles": 24188
+          },
+          "without_support": {
+            "layers": 278,
+            "layers_with_part_extrusion": 278,
+            "part_xy_extrusions": 8520,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 55.6,
+            "filament_cm3_including_support": 5.6,
+            "filament_g_including_support": 6.78,
+            "slicer_warnings": [
+              "Detected print stability issues: sole.stl Low bed adhesion Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 278,
+            "layers_with_part_extrusion": 278,
+            "part_xy_extrusions": 8520,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 55.6,
+            "filament_cm3_including_support": 5.64,
+            "filament_g_including_support": 6.83,
+            "slicer_warnings": [
+              "Detected print stability issues: sole.stl Low bed adhesion Consider enabling supports."
+            ]
+          }
+        }
+      ],
+      "native_manifest": {
+        "name": "sole",
+        "material": "TPU",
+        "quantity": 1,
+        "finish": "graphite"
+      }
+    },
+    "hip_lid": {
+      "pass": true,
+      "file": "stl/hip_lid.stl",
+      "source": "stl-native/hip_lid.stl",
+      "source_sha256": "69724decf53e557d7f42645a7b62d0a5d7f3d1cef19376016f202bfb09af48c2",
+      "material": "PETG",
+      "native_volume_mm3": 1470.666,
+      "native_extents_mm": [
+        20.24,
+        3.82,
+        37.61
+      ],
+      "profile": {
+        "layer-height": ".20",
+        "first-layer-height": ".20",
+        "nozzle-diameter": ".40",
+        "filament-diameter": "1.75",
+        "filament-density": "1.27",
+        "temperature": "235",
+        "first-layer-temperature": "240",
+        "bed-temperature": "75",
+        "first-layer-bed-temperature": "80",
+        "perimeters": "3",
+        "top-solid-layers": "4",
+        "bottom-solid-layers": "4",
+        "fill-density": "15%",
+        "skirts": "0",
+        "brim-width": "0",
+        "perimeter-speed": "40",
+        "external-perimeter-speed": "30",
+        "threads": "2"
+      },
+      "mesh": {
+        "sha256": "7a566f95cee4fe8c87ae51d7d07089aff0dc2f3d7333dff12176bb733db8193f",
+        "triangles": 22156,
+        "components": 1,
+        "watertight": true,
+        "consistent_winding": true,
+        "nonmanifold_or_boundary_edges": 0,
+        "degenerate_triangles": 0,
+        "solid_volume_mm3": 1470.666,
+        "extents_mm": [
+          20.24,
+          37.61,
+          3.82
+        ],
+        "lowest_z_mm": 0.0,
+        "source_extents_mm": [
+          20.239999771118164,
+          37.61017417907715,
+          3.820000648498535
+        ],
+        "matches_design_within_0.15_mm": true
+      },
+      "checks": {
+        "source_unchanged_through_slice": true,
+        "closed_single_shell": true,
+        "valid_edges_and_triangles": true,
+        "rigid_transform_keeps_mm_scale": true,
+        "part_extrudes_every_model_layer": true,
+        "positive_part_toolpaths": true,
+        "selected_slice_warning_free": true
+      },
+      "preferred_orientation": "-Y",
+      "selected": {
+        "native_face_down": "-Y",
+        "support_enabled": false,
+        "brim_mm": 0.0,
+        "bed_section_at_0.1mm_mm2": 647.07,
+        "bed_contact_fraction": 0.85,
+        "downward_overhang_projection_mm2": 0.0,
+        "mesh_transform": {
+          "assembly_to_print_R": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "translation_mm": [
+            10.119999885559082,
+            57.460174560546875,
+            17.440000534057617
+          ],
+          "size_mm": [
+            20.239999771118164,
+            37.61017417907715,
+            3.820000648498535
+          ],
+          "triangles": 22156
+        },
+        "without_support": {
+          "layers": 19,
+          "layers_with_part_extrusion": 19,
+          "part_xy_extrusions": 8418,
+          "support_xy_extrusions": 0,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 3.8,
+          "filament_cm3_including_support": 1.43,
+          "filament_g_including_support": 1.82,
+          "slicer_warnings": []
+        },
+        "selected_settings_slice": {
+          "layers": 19,
+          "layers_with_part_extrusion": 19,
+          "part_xy_extrusions": 8418,
+          "support_xy_extrusions": 0,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 3.8,
+          "filament_cm3_including_support": 1.43,
+          "filament_g_including_support": 1.82,
+          "slicer_warnings": []
+        }
+      },
+      "other_directions": [
+        {
+          "native_face_down": "-Z",
+          "support_enabled": false,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 16.06,
+          "bed_contact_fraction": 0.208,
+          "downward_overhang_projection_mm2": 61.08,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "translation_mm": [
+              10.119999885559082,
+              17.440000534057617,
+              -19.850000381469727
+            ],
+            "size_mm": [
+              20.239999771118164,
+              3.820000648498535,
+              37.61017417907715
+            ],
+            "triangles": 22156
+          },
+          "without_support": {
+            "layers": 188,
+            "layers_with_part_extrusion": 188,
+            "part_xy_extrusions": 11527,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 37.6,
+            "filament_cm3_including_support": 1.44,
+            "filament_g_including_support": 1.83,
+            "slicer_warnings": [
+              "Detected print stability issues: hip_lid.stl Low bed adhesion Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 188,
+            "layers_with_part_extrusion": 188,
+            "part_xy_extrusions": 11527,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 37.6,
+            "filament_cm3_including_support": 1.46,
+            "filament_g_including_support": 1.86,
+            "slicer_warnings": [
+              "Detected print stability issues: hip_lid.stl Low bed adhesion Consider enabling supports."
+            ]
+          }
+        },
+        {
+          "native_face_down": "+Z",
+          "support_enabled": false,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 5.73,
+          "bed_contact_fraction": 0.074,
+          "downward_overhang_projection_mm2": 67.04,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            ],
+            "translation_mm": [
+              10.119999885559082,
+              -13.619999885559082,
+              57.460174560546875
+            ],
+            "size_mm": [
+              20.239999771118164,
+              3.820000648498535,
+              37.61017417907715
+            ],
+            "triangles": 22156
+          },
+          "without_support": {
+            "layers": 188,
+            "layers_with_part_extrusion": 188,
+            "part_xy_extrusions": 11363,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 37.6,
+            "filament_cm3_including_support": 1.44,
+            "filament_g_including_support": 1.83,
+            "slicer_warnings": [
+              "Detected print stability issues: hip_lid.stl Low bed adhesion Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 188,
+            "layers_with_part_extrusion": 188,
+            "part_xy_extrusions": 11363,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 37.6,
+            "filament_cm3_including_support": 1.45,
+            "filament_g_including_support": 1.84,
+            "slicer_warnings": [
+              "Detected print stability issues: hip_lid.stl Low bed adhesion Consider enabling supports."
+            ]
+          }
+        },
+        {
+          "native_face_down": "+X",
+          "support_enabled": false,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 72.28,
+          "bed_contact_fraction": 0.503,
+          "downward_overhang_projection_mm2": 107.81,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              -19.850000381469727,
+              17.440000534057617,
+              10.119999885559082
+            ],
+            "size_mm": [
+              37.61017417907715,
+              3.820000648498535,
+              20.239999771118164
+            ],
+            "triangles": 22156
+          },
+          "without_support": {
+            "layers": 101,
+            "layers_with_part_extrusion": 101,
+            "part_xy_extrusions": 6419,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 20.2,
+            "filament_cm3_including_support": 1.47,
+            "filament_g_including_support": 1.86,
+            "slicer_warnings": [
+              "Detected print stability issues: hip_lid.stl Low bed adhesion Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 101,
+            "layers_with_part_extrusion": 101,
+            "part_xy_extrusions": 6419,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 20.2,
+            "filament_cm3_including_support": 1.5,
+            "filament_g_including_support": 1.91,
+            "slicer_warnings": [
+              "Detected print stability issues: hip_lid.stl Low bed adhesion Consider enabling supports."
+            ]
+          }
+        },
+        {
+          "native_face_down": "-X",
+          "support_enabled": false,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 72.29,
+          "bed_contact_fraction": 0.503,
+          "downward_overhang_projection_mm2": 108.12,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              57.460174560546875,
+              17.440000534057617,
+              10.119999885559082
+            ],
+            "size_mm": [
+              37.61017417907715,
+              3.820000648498535,
+              20.239999771118164
+            ],
+            "triangles": 22156
+          },
+          "without_support": {
+            "layers": 101,
+            "layers_with_part_extrusion": 101,
+            "part_xy_extrusions": 6453,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 20.2,
+            "filament_cm3_including_support": 1.47,
+            "filament_g_including_support": 1.86,
+            "slicer_warnings": [
+              "Detected print stability issues: hip_lid.stl Low bed adhesion Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 101,
+            "layers_with_part_extrusion": 101,
+            "part_xy_extrusions": 6453,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 20.2,
+            "filament_cm3_including_support": 1.5,
+            "filament_g_including_support": 1.91,
+            "slicer_warnings": [
+              "Detected print stability issues: hip_lid.stl Low bed adhesion Consider enabling supports."
+            ]
+          }
+        },
+        {
+          "native_face_down": "+Y",
+          "support_enabled": true,
+          "brim_mm": 0.0,
+          "bed_section_at_0.1mm_mm2": 164.07,
+          "bed_contact_fraction": 0.216,
+          "downward_overhang_projection_mm2": 522.24,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              10.119999885559082,
+              -19.850000381469727,
+              -13.619999885559082
+            ],
+            "size_mm": [
+              20.239999771118164,
+              37.61017417907715,
+              3.820000648498535
+            ],
+            "triangles": 22156
+          },
+          "without_support": {
+            "layers": 19,
+            "layers_with_part_extrusion": 19,
+            "part_xy_extrusions": 8259,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 3.8,
+            "filament_cm3_including_support": 1.49,
+            "filament_g_including_support": 1.89,
+            "slicer_warnings": [
+              "Detected print stability issues: hip_lid.stl Floating bridge anchors, Loose extrusions, Long bridging extrusions Consider enabling supports."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 23,
+            "layers_with_part_extrusion": 19,
+            "part_xy_extrusions": 8259,
+            "support_xy_extrusions": 664,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 3.8,
+            "filament_cm3_including_support": 1.66,
+            "filament_g_including_support": 2.11,
+            "slicer_warnings": []
+          }
+        }
+      ],
+      "native_manifest": {
+        "name": "hip_lid",
+        "material": "PETG",
+        "quantity": 1,
+        "finish": "porcelain"
+      }
+    },
+    "knee_lid": {
+      "pass": true,
+      "file": "stl/knee_lid.stl",
+      "source": "stl-native/knee_lid.stl",
+      "source_sha256": "da8df458bfd010287b1f83336ce19a422cfef88e2b3f4532c810a15cb6e54bed",
+      "material": "PETG",
+      "native_volume_mm3": 1470.667,
+      "native_extents_mm": [
+        3.82,
+        20.24,
+        37.61
+      ],
+      "profile": {
+        "layer-height": ".20",
+        "first-layer-height": ".20",
+        "nozzle-diameter": ".40",
+        "filament-diameter": "1.75",
+        "filament-density": "1.27",
+        "temperature": "235",
+        "first-layer-temperature": "240",
+        "bed-temperature": "75",
+        "first-layer-bed-temperature": "80",
+        "perimeters": "3",
+        "top-solid-layers": "4",
+        "bottom-solid-layers": "4",
+        "fill-density": "15%",
+        "skirts": "0",
+        "brim-width": "0",
+        "perimeter-speed": "40",
+        "external-perimeter-speed": "30",
+        "threads": "2"
+      },
+      "mesh": {
+        "sha256": "c97dfadf6ca0e708a8e7f36e86ec7a0c34f89172af48c9a62aa51f0ca9b145d3",
+        "triangles": 21742,
+        "components": 1,
+        "watertight": true,
+        "consistent_winding": true,
+        "nonmanifold_or_boundary_edges": 0,
+        "degenerate_triangles": 0,
+        "solid_volume_mm3": 1470.667,
+        "extents_mm": [
+          37.61,
+          20.24,
+          3.82
+        ],
+        "lowest_z_mm": 0.0,
+        "source_extents_mm": [
+          37.61017608642578,
+          20.239999771118164,
+          3.820000648498535
+        ],
+        "matches_design_within_0.15_mm": true
+      },
+      "checks": {
+        "source_unchanged_through_slice": true,
+        "closed_single_shell": true,
+        "valid_edges_and_triangles": true,
+        "rigid_transform_keeps_mm_scale": true,
+        "part_extrudes_every_model_layer": true,
+        "positive_part_toolpaths": true,
+        "selected_slice_warning_free": true
+      },
+      "preferred_orientation": "-X",
+      "selected": {
+        "native_face_down": "-X",
+        "support_enabled": false,
+        "brim_mm": 0.0,
+        "bed_section_at_0.1mm_mm2": 647.07,
+        "bed_contact_fraction": 0.85,
+        "downward_overhang_projection_mm2": 0.0,
+        "mesh_transform": {
+          "assembly_to_print_R": [
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "translation_mm": [
+            107.46017456054688,
+            10.119999885559082,
+            17.440000534057617
+          ],
+          "size_mm": [
+            37.61017608642578,
+            20.239999771118164,
+            3.820000648498535
+          ],
+          "triangles": 21742
+        },
+        "without_support": {
+          "layers": 19,
+          "layers_with_part_extrusion": 19,
+          "part_xy_extrusions": 8434,
+          "support_xy_extrusions": 0,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 3.8,
+          "filament_cm3_including_support": 1.43,
+          "filament_g_including_support": 1.82,
+          "slicer_warnings": []
+        },
+        "selected_settings_slice": {
+          "layers": 19,
+          "layers_with_part_extrusion": 19,
+          "part_xy_extrusions": 8434,
+          "support_xy_extrusions": 0,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 3.8,
+          "filament_cm3_including_support": 1.43,
+          "filament_g_including_support": 1.82,
+          "slicer_warnings": []
+        }
+      },
+      "other_directions": [
+        {
+          "native_face_down": "-Z",
+          "support_enabled": false,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 16.06,
+          "bed_contact_fraction": 0.208,
+          "downward_overhang_projection_mm2": 61.08,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "translation_mm": [
+              17.440000534057617,
+              10.119999885559082,
+              -69.8499984741211
+            ],
+            "size_mm": [
+              3.820000648498535,
+              20.239999771118164,
+              37.61017608642578
+            ],
+            "triangles": 21742
+          },
+          "without_support": {
+            "layers": 188,
+            "layers_with_part_extrusion": 188,
+            "part_xy_extrusions": 11311,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 37.6,
+            "filament_cm3_including_support": 1.44,
+            "filament_g_including_support": 1.83,
+            "slicer_warnings": [
+              "Detected print stability issues: knee_lid.stl Low bed adhesion Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 188,
+            "layers_with_part_extrusion": 188,
+            "part_xy_extrusions": 11311,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 37.6,
+            "filament_cm3_including_support": 1.46,
+            "filament_g_including_support": 1.86,
+            "slicer_warnings": [
+              "Detected print stability issues: knee_lid.stl Low bed adhesion Consider enabling supports."
+            ]
+          }
+        },
+        {
+          "native_face_down": "+Z",
+          "support_enabled": false,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 5.73,
+          "bed_contact_fraction": 0.074,
+          "downward_overhang_projection_mm2": 66.98,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            ],
+            "translation_mm": [
+              17.440000534057617,
+              10.119999885559082,
+              107.46017456054688
+            ],
+            "size_mm": [
+              3.820000648498535,
+              20.239999771118164,
+              37.61017608642578
+            ],
+            "triangles": 21742
+          },
+          "without_support": {
+            "layers": 188,
+            "layers_with_part_extrusion": 188,
+            "part_xy_extrusions": 11192,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 37.6,
+            "filament_cm3_including_support": 1.44,
+            "filament_g_including_support": 1.83,
+            "slicer_warnings": [
+              "Detected print stability issues: knee_lid.stl Low bed adhesion Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 188,
+            "layers_with_part_extrusion": 188,
+            "part_xy_extrusions": 11192,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 37.6,
+            "filament_cm3_including_support": 1.45,
+            "filament_g_including_support": 1.84,
+            "slicer_warnings": [
+              "Detected print stability issues: knee_lid.stl Low bed adhesion Consider enabling supports."
+            ]
+          }
+        },
+        {
+          "native_face_down": "+X",
+          "support_enabled": true,
+          "brim_mm": 0.0,
+          "bed_section_at_0.1mm_mm2": 164.07,
+          "bed_contact_fraction": 0.216,
+          "downward_overhang_projection_mm2": 522.24,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              -69.8499984741211,
+              10.119999885559082,
+              -13.619999885559082
+            ],
+            "size_mm": [
+              37.61017608642578,
+              20.239999771118164,
+              3.820000648498535
+            ],
+            "triangles": 21742
+          },
+          "without_support": {
+            "layers": 19,
+            "layers_with_part_extrusion": 19,
+            "part_xy_extrusions": 8225,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 3.8,
+            "filament_cm3_including_support": 1.49,
+            "filament_g_including_support": 1.89,
+            "slicer_warnings": [
+              "Detected print stability issues: knee_lid.stl Floating bridge anchors, Loose extrusions, Long bridging extrusions Consider enabling supports."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 23,
+            "layers_with_part_extrusion": 19,
+            "part_xy_extrusions": 8225,
+            "support_xy_extrusions": 925,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 3.8,
+            "filament_cm3_including_support": 1.65,
+            "filament_g_including_support": 2.1,
+            "slicer_warnings": []
+          }
+        },
+        {
+          "native_face_down": "+Y",
+          "support_enabled": false,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 72.29,
+          "bed_contact_fraction": 0.503,
+          "downward_overhang_projection_mm2": 108.11,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              17.440000534057617,
+              -69.8499984741211,
+              10.119999885559082
+            ],
+            "size_mm": [
+              3.820000648498535,
+              37.61017608642578,
+              20.239999771118164
+            ],
+            "triangles": 21742
+          },
+          "without_support": {
+            "layers": 101,
+            "layers_with_part_extrusion": 101,
+            "part_xy_extrusions": 6392,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 20.2,
+            "filament_cm3_including_support": 1.47,
+            "filament_g_including_support": 1.86,
+            "slicer_warnings": [
+              "Detected print stability issues: knee_lid.stl Low bed adhesion Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 101,
+            "layers_with_part_extrusion": 101,
+            "part_xy_extrusions": 6392,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 20.2,
+            "filament_cm3_including_support": 1.5,
+            "filament_g_including_support": 1.91,
+            "slicer_warnings": [
+              "Detected print stability issues: knee_lid.stl Low bed adhesion Consider enabling supports."
+            ]
+          }
+        },
+        {
+          "native_face_down": "-Y",
+          "support_enabled": true,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 72.29,
+          "bed_contact_fraction": 0.503,
+          "downward_overhang_projection_mm2": 107.75,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              17.440000534057617,
+              107.46017456054688,
+              10.119999885559082
+            ],
+            "size_mm": [
+              3.820000648498535,
+              37.61017608642578,
+              20.239999771118164
+            ],
+            "triangles": 21742
+          },
+          "without_support": {
+            "layers": 101,
+            "layers_with_part_extrusion": 101,
+            "part_xy_extrusions": 6384,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 20.2,
+            "filament_cm3_including_support": 1.47,
+            "filament_g_including_support": 1.86,
+            "slicer_warnings": [
+              "Detected print stability issues: knee_lid.stl Floating bridge anchors, Low bed adhesion Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 132,
+            "layers_with_part_extrusion": 101,
+            "part_xy_extrusions": 6384,
+            "support_xy_extrusions": 4297,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 20.2,
+            "filament_cm3_including_support": 2.48,
+            "filament_g_including_support": 3.15,
+            "slicer_warnings": []
+          }
+        }
+      ],
+      "native_manifest": {
+        "name": "knee_lid",
+        "material": "PETG",
+        "quantity": 1,
+        "finish": "porcelain"
+      }
+    },
+    "hip_blue_cap": {
+      "pass": true,
+      "file": "stl/hip_blue_cap.stl",
+      "source": "stl-native/hip_blue_cap.stl",
+      "source_sha256": "fc1f7d5733976ea7fd147f3a652745cc6665cf94a8db264239a0a4f23dd1a820",
+      "material": "PETG",
+      "native_volume_mm3": 204.02,
+      "native_extents_mm": [
+        10.4,
+        3.61,
+        10.399
+      ],
+      "profile": {
+        "layer-height": ".20",
+        "first-layer-height": ".20",
+        "nozzle-diameter": ".40",
+        "filament-diameter": "1.75",
+        "filament-density": "1.27",
+        "temperature": "235",
+        "first-layer-temperature": "240",
+        "bed-temperature": "75",
+        "first-layer-bed-temperature": "80",
+        "perimeters": "3",
+        "top-solid-layers": "4",
+        "bottom-solid-layers": "4",
+        "fill-density": "15%",
+        "skirts": "0",
+        "brim-width": "0",
+        "perimeter-speed": "40",
+        "external-perimeter-speed": "30",
+        "threads": "2"
+      },
+      "mesh": {
+        "sha256": "e37f3d495f0fde6e2eb112818322b3210dc025fd26bde606f67083ba0d72c4da",
+        "triangles": 24042,
+        "components": 1,
+        "watertight": true,
+        "consistent_winding": true,
+        "nonmanifold_or_boundary_edges": 0,
+        "degenerate_triangles": 0,
+        "solid_volume_mm3": 204.02,
+        "extents_mm": [
+          10.4,
+          10.399,
+          3.61
+        ],
+        "lowest_z_mm": 0.0,
+        "source_extents_mm": [
+          10.399811744689941,
+          10.399478912353516,
+          3.609999656677246
+        ],
+        "matches_design_within_0.15_mm": true
+      },
+      "checks": {
+        "source_unchanged_through_slice": true,
+        "closed_single_shell": true,
+        "valid_edges_and_triangles": true,
+        "rigid_transform_keeps_mm_scale": true,
+        "part_extrudes_every_model_layer": true,
+        "positive_part_toolpaths": true,
+        "selected_slice_warning_free": true
+      },
+      "preferred_orientation": "+Y",
+      "selected": {
+        "native_face_down": "+Y",
+        "support_enabled": false,
+        "brim_mm": 0.0,
+        "bed_section_at_0.1mm_mm2": 84.92,
+        "bed_contact_fraction": 0.785,
+        "downward_overhang_projection_mm2": 6.81,
+        "mesh_transform": {
+          "assembly_to_print_R": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ]
+          ],
+          "translation_mm": [
+            5.199813365936279,
+            -38.80051803588867,
+            18.469999313354492
+          ],
+          "size_mm": [
+            10.399811744689941,
+            10.399478912353516,
+            3.609999656677246
+          ],
+          "triangles": 24042
+        },
+        "without_support": {
+          "layers": 18,
+          "layers_with_part_extrusion": 18,
+          "part_xy_extrusions": 2770,
+          "support_xy_extrusions": 0,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 3.6,
+          "filament_cm3_including_support": 0.2,
+          "filament_g_including_support": 0.26,
+          "slicer_warnings": []
+        },
+        "selected_settings_slice": {
+          "layers": 18,
+          "layers_with_part_extrusion": 18,
+          "part_xy_extrusions": 2770,
+          "support_xy_extrusions": 0,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 3.6,
+          "filament_cm3_including_support": 0.2,
+          "filament_g_including_support": 0.26,
+          "slicer_warnings": []
+        }
+      },
+      "other_directions": [
+        {
+          "native_face_down": "-Z",
+          "support_enabled": true,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 3.65,
+          "bed_contact_fraction": 0.097,
+          "downward_overhang_projection_mm2": 18.42,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "translation_mm": [
+              5.199813365936279,
+              -14.859999656677246,
+              -38.80051803588867
+            ],
+            "size_mm": [
+              10.399811744689941,
+              3.609999656677246,
+              10.399478912353516
+            ],
+            "triangles": 24042
+          },
+          "without_support": {
+            "layers": 52,
+            "layers_with_part_extrusion": 52,
+            "part_xy_extrusions": 2889,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 10.4,
+            "filament_cm3_including_support": 0.2,
+            "filament_g_including_support": 0.25,
+            "slicer_warnings": [
+              "Detected print stability issues: hip_blue_cap.stl Low bed adhesion, Loose extrusions Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 59,
+            "layers_with_part_extrusion": 52,
+            "part_xy_extrusions": 2889,
+            "support_xy_extrusions": 936,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 10.4,
+            "filament_cm3_including_support": 0.29,
+            "filament_g_including_support": 0.37,
+            "slicer_warnings": []
+          }
+        },
+        {
+          "native_face_down": "+Z",
+          "support_enabled": true,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 3.64,
+          "bed_contact_fraction": 0.097,
+          "downward_overhang_projection_mm2": 18.35,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            ],
+            "translation_mm": [
+              5.199813365936279,
+              18.469999313354492,
+              49.19999694824219
+            ],
+            "size_mm": [
+              10.399811744689941,
+              3.609999656677246,
+              10.399478912353516
+            ],
+            "triangles": 24042
+          },
+          "without_support": {
+            "layers": 52,
+            "layers_with_part_extrusion": 52,
+            "part_xy_extrusions": 2867,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 10.4,
+            "filament_cm3_including_support": 0.2,
+            "filament_g_including_support": 0.25,
+            "slicer_warnings": [
+              "Detected print stability issues: hip_blue_cap.stl Low bed adhesion, Loose extrusions Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 59,
+            "layers_with_part_extrusion": 52,
+            "part_xy_extrusions": 2867,
+            "support_xy_extrusions": 954,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 10.4,
+            "filament_cm3_including_support": 0.29,
+            "filament_g_including_support": 0.37,
+            "slicer_warnings": []
+          }
+        },
+        {
+          "native_face_down": "+X",
+          "support_enabled": true,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 3.64,
+          "bed_contact_fraction": 0.097,
+          "downward_overhang_projection_mm2": 26.54,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              -38.80051803588867,
+              -14.859999656677246,
+              5.199998378753662
+            ],
+            "size_mm": [
+              10.399478912353516,
+              3.609999656677246,
+              10.399811744689941
+            ],
+            "triangles": 24042
+          },
+          "without_support": {
+            "layers": 52,
+            "layers_with_part_extrusion": 52,
+            "part_xy_extrusions": 2460,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 10.4,
+            "filament_cm3_including_support": 0.2,
+            "filament_g_including_support": 0.26,
+            "slicer_warnings": [
+              "Detected print stability issues: hip_blue_cap.stl Low bed adhesion, Loose extrusions Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 59,
+            "layers_with_part_extrusion": 52,
+            "part_xy_extrusions": 2460,
+            "support_xy_extrusions": 1452,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 10.4,
+            "filament_cm3_including_support": 0.35,
+            "filament_g_including_support": 0.44,
+            "slicer_warnings": []
+          }
+        },
+        {
+          "native_face_down": "-X",
+          "support_enabled": true,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 3.64,
+          "bed_contact_fraction": 0.097,
+          "downward_overhang_projection_mm2": 26.71,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              49.19999694824219,
+              -14.859999656677246,
+              5.199813365936279
+            ],
+            "size_mm": [
+              10.399478912353516,
+              3.609999656677246,
+              10.399811744689941
+            ],
+            "triangles": 24042
+          },
+          "without_support": {
+            "layers": 52,
+            "layers_with_part_extrusion": 52,
+            "part_xy_extrusions": 2459,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 10.4,
+            "filament_cm3_including_support": 0.2,
+            "filament_g_including_support": 0.26,
+            "slicer_warnings": [
+              "Detected print stability issues: hip_blue_cap.stl Low bed adhesion, Loose extrusions Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 59,
+            "layers_with_part_extrusion": 52,
+            "part_xy_extrusions": 2459,
+            "support_xy_extrusions": 1495,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 10.4,
+            "filament_cm3_including_support": 0.35,
+            "filament_g_including_support": 0.45,
+            "slicer_warnings": []
+          }
+        },
+        {
+          "native_face_down": "-Y",
+          "support_enabled": true,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 32.67,
+          "bed_contact_fraction": 0.302,
+          "downward_overhang_projection_mm2": 59.05,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              5.199813365936279,
+              49.19999694824219,
+              -14.859999656677246
+            ],
+            "size_mm": [
+              10.399811744689941,
+              10.399478912353516,
+              3.609999656677246
+            ],
+            "triangles": 24042
+          },
+          "without_support": {
+            "layers": 18,
+            "layers_with_part_extrusion": 18,
+            "part_xy_extrusions": 2802,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 3.6,
+            "filament_cm3_including_support": 0.21,
+            "filament_g_including_support": 0.27,
+            "slicer_warnings": [
+              "Detected print stability issues: hip_blue_cap.stl Low bed adhesion, Loose extrusions Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 20,
+            "layers_with_part_extrusion": 18,
+            "part_xy_extrusions": 2802,
+            "support_xy_extrusions": 998,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 3.6,
+            "filament_cm3_including_support": 0.37,
+            "filament_g_including_support": 0.47,
+            "slicer_warnings": []
+          }
+        }
+      ],
+      "native_manifest": {
+        "name": "hip_blue_cap",
+        "material": "PETG",
+        "quantity": 1,
+        "finish": "cobalt"
+      }
+    },
+    "knee_blue_cap": {
+      "pass": true,
+      "file": "stl/knee_blue_cap.stl",
+      "source": "stl-native/knee_blue_cap.stl",
+      "source_sha256": "2d0c36d7b178e42a96e4b55aa53f9d959658634c944ab1e0b84832438648c127",
+      "material": "PETG",
+      "native_volume_mm3": 204.02,
+      "native_extents_mm": [
+        3.61,
+        10.4,
+        10.4
+      ],
+      "profile": {
+        "layer-height": ".20",
+        "first-layer-height": ".20",
+        "nozzle-diameter": ".40",
+        "filament-diameter": "1.75",
+        "filament-density": "1.27",
+        "temperature": "235",
+        "first-layer-temperature": "240",
+        "bed-temperature": "75",
+        "first-layer-bed-temperature": "80",
+        "perimeters": "3",
+        "top-solid-layers": "4",
+        "bottom-solid-layers": "4",
+        "fill-density": "15%",
+        "skirts": "0",
+        "brim-width": "0",
+        "perimeter-speed": "40",
+        "external-perimeter-speed": "30",
+        "threads": "2"
+      },
+      "mesh": {
+        "sha256": "9bb738d05bb5e7f79378358e5bca63bba378c934a0138b519ff33df3e1de8acf",
+        "triangles": 24028,
+        "components": 1,
+        "watertight": true,
+        "consistent_winding": true,
+        "nonmanifold_or_boundary_edges": 0,
+        "degenerate_triangles": 0,
+        "solid_volume_mm3": 204.02,
+        "extents_mm": [
+          10.4,
+          10.4,
+          3.61
+        ],
+        "lowest_z_mm": 0.0,
+        "source_extents_mm": [
+          10.399993896484375,
+          10.399811744689941,
+          3.609999656677246
+        ],
+        "matches_design_within_0.15_mm": true
+      },
+      "checks": {
+        "source_unchanged_through_slice": true,
+        "closed_single_shell": true,
+        "valid_edges_and_triangles": true,
+        "rigid_transform_keeps_mm_scale": true,
+        "part_extrudes_every_model_layer": true,
+        "positive_part_toolpaths": true,
+        "selected_slice_warning_free": true
+      },
+      "preferred_orientation": "+X",
+      "selected": {
+        "native_face_down": "+X",
+        "support_enabled": false,
+        "brim_mm": 0.0,
+        "bed_section_at_0.1mm_mm2": 84.92,
+        "bed_contact_fraction": 0.785,
+        "downward_overhang_projection_mm2": 6.81,
+        "mesh_transform": {
+          "assembly_to_print_R": [
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -1.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "translation_mm": [
+            -88.80000305175781,
+            5.199998378753662,
+            18.469999313354492
+          ],
+          "size_mm": [
+            10.399993896484375,
+            10.399811744689941,
+            3.609999656677246
+          ],
+          "triangles": 24028
+        },
+        "without_support": {
+          "layers": 18,
+          "layers_with_part_extrusion": 18,
+          "part_xy_extrusions": 2756,
+          "support_xy_extrusions": 0,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 3.6,
+          "filament_cm3_including_support": 0.2,
+          "filament_g_including_support": 0.26,
+          "slicer_warnings": []
+        },
+        "selected_settings_slice": {
+          "layers": 18,
+          "layers_with_part_extrusion": 18,
+          "part_xy_extrusions": 2756,
+          "support_xy_extrusions": 0,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 3.6,
+          "filament_cm3_including_support": 0.2,
+          "filament_g_including_support": 0.26,
+          "slicer_warnings": []
+        }
+      },
+      "other_directions": [
+        {
+          "native_face_down": "-Z",
+          "support_enabled": true,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 3.64,
+          "bed_contact_fraction": 0.097,
+          "downward_overhang_projection_mm2": 18.42,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "translation_mm": [
+              -14.859999656677246,
+              5.199998378753662,
+              -88.80000305175781
+            ],
+            "size_mm": [
+              3.609999656677246,
+              10.399811744689941,
+              10.399993896484375
+            ],
+            "triangles": 24028
+          },
+          "without_support": {
+            "layers": 52,
+            "layers_with_part_extrusion": 52,
+            "part_xy_extrusions": 3017,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 10.4,
+            "filament_cm3_including_support": 0.2,
+            "filament_g_including_support": 0.25,
+            "slicer_warnings": [
+              "Detected print stability issues: knee_blue_cap.stl Low bed adhesion, Loose extrusions Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 59,
+            "layers_with_part_extrusion": 52,
+            "part_xy_extrusions": 3017,
+            "support_xy_extrusions": 790,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 10.4,
+            "filament_cm3_including_support": 0.29,
+            "filament_g_including_support": 0.37,
+            "slicer_warnings": []
+          }
+        },
+        {
+          "native_face_down": "+Z",
+          "support_enabled": true,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 3.64,
+          "bed_contact_fraction": 0.097,
+          "downward_overhang_projection_mm2": 18.34,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            ],
+            "translation_mm": [
+              -14.859999656677246,
+              5.199813365936279,
+              99.19999694824219
+            ],
+            "size_mm": [
+              3.609999656677246,
+              10.399811744689941,
+              10.399993896484375
+            ],
+            "triangles": 24028
+          },
+          "without_support": {
+            "layers": 52,
+            "layers_with_part_extrusion": 52,
+            "part_xy_extrusions": 3025,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 10.4,
+            "filament_cm3_including_support": 0.2,
+            "filament_g_including_support": 0.25,
+            "slicer_warnings": [
+              "Detected print stability issues: knee_blue_cap.stl Low bed adhesion, Loose extrusions Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 59,
+            "layers_with_part_extrusion": 52,
+            "part_xy_extrusions": 3025,
+            "support_xy_extrusions": 790,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 10.4,
+            "filament_cm3_including_support": 0.29,
+            "filament_g_including_support": 0.37,
+            "slicer_warnings": []
+          }
+        },
+        {
+          "native_face_down": "-X",
+          "support_enabled": true,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 32.67,
+          "bed_contact_fraction": 0.302,
+          "downward_overhang_projection_mm2": 59.05,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              99.19999694824219,
+              5.199998378753662,
+              -14.859999656677246
+            ],
+            "size_mm": [
+              10.399993896484375,
+              10.399811744689941,
+              3.609999656677246
+            ],
+            "triangles": 24028
+          },
+          "without_support": {
+            "layers": 18,
+            "layers_with_part_extrusion": 18,
+            "part_xy_extrusions": 2784,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 3.6,
+            "filament_cm3_including_support": 0.21,
+            "filament_g_including_support": 0.27,
+            "slicer_warnings": [
+              "Detected print stability issues: knee_blue_cap.stl Low bed adhesion, Loose extrusions Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 20,
+            "layers_with_part_extrusion": 18,
+            "part_xy_extrusions": 2784,
+            "support_xy_extrusions": 1051,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 3.6,
+            "filament_cm3_including_support": 0.37,
+            "filament_g_including_support": 0.47,
+            "slicer_warnings": []
+          }
+        },
+        {
+          "native_face_down": "+Y",
+          "support_enabled": true,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 3.64,
+          "bed_contact_fraction": 0.097,
+          "downward_overhang_projection_mm2": 26.72,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              -14.859999656677246,
+              -88.80000305175781,
+              5.199813365936279
+            ],
+            "size_mm": [
+              3.609999656677246,
+              10.399993896484375,
+              10.399811744689941
+            ],
+            "triangles": 24028
+          },
+          "without_support": {
+            "layers": 52,
+            "layers_with_part_extrusion": 52,
+            "part_xy_extrusions": 2579,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 10.4,
+            "filament_cm3_including_support": 0.2,
+            "filament_g_including_support": 0.26,
+            "slicer_warnings": [
+              "Detected print stability issues: knee_blue_cap.stl Low bed adhesion, Loose extrusions Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 59,
+            "layers_with_part_extrusion": 52,
+            "part_xy_extrusions": 2579,
+            "support_xy_extrusions": 1180,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 10.4,
+            "filament_cm3_including_support": 0.35,
+            "filament_g_including_support": 0.45,
+            "slicer_warnings": []
+          }
+        },
+        {
+          "native_face_down": "-Y",
+          "support_enabled": true,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 3.64,
+          "bed_contact_fraction": 0.097,
+          "downward_overhang_projection_mm2": 26.54,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              -14.859999656677246,
+              99.19999694824219,
+              5.199998378753662
+            ],
+            "size_mm": [
+              3.609999656677246,
+              10.399993896484375,
+              10.399811744689941
+            ],
+            "triangles": 24028
+          },
+          "without_support": {
+            "layers": 52,
+            "layers_with_part_extrusion": 52,
+            "part_xy_extrusions": 2580,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 10.4,
+            "filament_cm3_including_support": 0.2,
+            "filament_g_including_support": 0.26,
+            "slicer_warnings": [
+              "Detected print stability issues: knee_blue_cap.stl Low bed adhesion, Loose extrusions Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 59,
+            "layers_with_part_extrusion": 52,
+            "part_xy_extrusions": 2580,
+            "support_xy_extrusions": 1139,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 10.4,
+            "filament_cm3_including_support": 0.35,
+            "filament_g_including_support": 0.44,
+            "slicer_warnings": []
+          }
+        }
+      ],
+      "native_manifest": {
+        "name": "knee_blue_cap",
+        "material": "PETG",
+        "quantity": 1,
+        "finish": "cobalt"
+      }
+    },
+    "tip_tread": {
+      "pass": true,
+      "file": "stl/tip_tread.stl",
+      "source": "stl-native/tip_tread.stl",
+      "source_sha256": "96aa4781bc78f45127ecf28de198d3cb9b90384fefc2c95d6f5c7d61d8e8140d",
+      "material": "TPU 95A",
+      "native_volume_mm3": 2619.99,
+      "native_extents_mm": [
+        12.0,
+        32.6,
+        12.0
+      ],
+      "profile": {
+        "layer-height": ".20",
+        "first-layer-height": ".20",
+        "nozzle-diameter": ".40",
+        "filament-diameter": "1.75",
+        "filament-density": "1.21",
+        "temperature": "225",
+        "first-layer-temperature": "225",
+        "bed-temperature": "50",
+        "first-layer-bed-temperature": "50",
+        "perimeters": "3",
+        "top-solid-layers": "4",
+        "bottom-solid-layers": "4",
+        "fill-density": "15%",
+        "skirts": "0",
+        "brim-width": "0",
+        "perimeter-speed": "20",
+        "external-perimeter-speed": "16",
+        "threads": "2",
+        "infill-speed": "22"
+      },
+      "mesh": {
+        "sha256": "eeceb8ed428fcd4d0dea73124e8b5de8d0353960f3074097638c5adf13ed3721",
+        "triangles": 27994,
+        "components": 1,
+        "watertight": true,
+        "consistent_winding": true,
+        "nonmanifold_or_boundary_edges": 0,
+        "degenerate_triangles": 0,
+        "solid_volume_mm3": 2619.99,
+        "extents_mm": [
+          12.0,
+          12.0,
+          32.6
+        ],
+        "lowest_z_mm": 0.0,
+        "source_extents_mm": [
+          11.999979734420776,
+          11.999984741210938,
+          32.599998474121094
+        ],
+        "matches_design_within_0.15_mm": true
+      },
+      "checks": {
+        "source_unchanged_through_slice": true,
+        "closed_single_shell": true,
+        "valid_edges_and_triangles": true,
+        "rigid_transform_keeps_mm_scale": true,
+        "part_extrudes_every_model_layer": true,
+        "positive_part_toolpaths": true,
+        "selected_slice_warning_free": true
+      },
+      "preferred_orientation": "+Y",
+      "selected": {
+        "native_face_down": "+Y",
+        "support_enabled": false,
+        "brim_mm": 3.0,
+        "bed_section_at_0.1mm_mm2": 113.03,
+        "bed_contact_fraction": 0.785,
+        "downward_overhang_projection_mm2": 3.43,
+        "mesh_transform": {
+          "assembly_to_print_R": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ]
+          ],
+          "translation_mm": [
+            8.599997520446777,
+            -136.0,
+            16.299999237060547
+          ],
+          "size_mm": [
+            11.999979734420776,
+            11.999984741210938,
+            32.599998474121094
+          ],
+          "triangles": 27994
+        },
+        "without_support": {
+          "layers": 163,
+          "layers_with_part_extrusion": 163,
+          "part_xy_extrusions": 45456,
+          "support_xy_extrusions": 0,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 32.6,
+          "filament_cm3_including_support": 2.63,
+          "filament_g_including_support": 3.18,
+          "slicer_warnings": [
+            "Detected print stability issues: tip_tread.stl Low bed adhesion Consider enabling supports. Also consider enabling brim."
+          ]
+        },
+        "selected_settings_slice": {
+          "layers": 163,
+          "layers_with_part_extrusion": 163,
+          "part_xy_extrusions": 45456,
+          "support_xy_extrusions": 0,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 32.6,
+          "filament_cm3_including_support": 2.65,
+          "filament_g_including_support": 3.21,
+          "slicer_warnings": []
+        }
+      },
+      "other_directions": [
+        {
+          "native_face_down": "-Z",
+          "support_enabled": false,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 6.99,
+          "bed_contact_fraction": 0.018,
+          "downward_overhang_projection_mm2": 261.42,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "translation_mm": [
+              8.599997520446777,
+              16.299999237060547,
+              -136.0
+            ],
+            "size_mm": [
+              11.999979734420776,
+              32.599998474121094,
+              11.999984741210938
+            ],
+            "triangles": 27994
+          },
+          "without_support": {
+            "layers": 60,
+            "layers_with_part_extrusion": 60,
+            "part_xy_extrusions": 5791,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 12.0,
+            "filament_cm3_including_support": 2.46,
+            "filament_g_including_support": 2.98,
+            "slicer_warnings": [
+              "Detected print stability issues: tip_tread.stl Low bed adhesion Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 60,
+            "layers_with_part_extrusion": 60,
+            "part_xy_extrusions": 5791,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 12.0,
+            "filament_cm3_including_support": 2.47,
+            "filament_g_including_support": 2.99,
+            "slicer_warnings": [
+              "Detected print stability issues: tip_tread.stl Low bed adhesion Consider enabling supports."
+            ]
+          }
+        },
+        {
+          "native_face_down": "+Z",
+          "support_enabled": false,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 70.71,
+          "bed_contact_fraction": 0.181,
+          "downward_overhang_projection_mm2": 164.93,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            ],
+            "translation_mm": [
+              8.599997520446777,
+              16.299999237060547,
+              147.99998474121094
+            ],
+            "size_mm": [
+              11.999979734420776,
+              32.599998474121094,
+              11.999984741210938
+            ],
+            "triangles": 27994
+          },
+          "without_support": {
+            "layers": 60,
+            "layers_with_part_extrusion": 60,
+            "part_xy_extrusions": 5925,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 12.0,
+            "filament_cm3_including_support": 2.47,
+            "filament_g_including_support": 2.99,
+            "slicer_warnings": [
+              "Detected print stability issues: tip_tread.stl Low bed adhesion Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 60,
+            "layers_with_part_extrusion": 60,
+            "part_xy_extrusions": 5925,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 12.0,
+            "filament_cm3_including_support": 2.52,
+            "filament_g_including_support": 3.05,
+            "slicer_warnings": []
+          }
+        },
+        {
+          "native_face_down": "+X",
+          "support_enabled": true,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 70.26,
+          "bed_contact_fraction": 0.18,
+          "downward_overhang_projection_mm2": 361.54,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              -136.0,
+              16.299999237060547,
+              3.399982213973999
+            ],
+            "size_mm": [
+              11.999984741210938,
+              32.599998474121094,
+              11.999979734420776
+            ],
+            "triangles": 27994
+          },
+          "without_support": {
+            "layers": 60,
+            "layers_with_part_extrusion": 60,
+            "part_xy_extrusions": 5769,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 12.0,
+            "filament_cm3_including_support": 2.37,
+            "filament_g_including_support": 2.87,
+            "slicer_warnings": [
+              "Detected print stability issues: tip_tread.stl Floating bridge anchors, Low bed adhesion, Loose extrusions, Long bridging extrusions Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 72,
+            "layers_with_part_extrusion": 60,
+            "part_xy_extrusions": 5769,
+            "support_xy_extrusions": 2039,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 12.0,
+            "filament_cm3_including_support": 3.5,
+            "filament_g_including_support": 4.24,
+            "slicer_warnings": []
+          }
+        },
+        {
+          "native_face_down": "-X",
+          "support_enabled": true,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 70.62,
+          "bed_contact_fraction": 0.181,
+          "downward_overhang_projection_mm2": 369.82,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              147.99998474121094,
+              16.299999237060547,
+              8.599997520446777
+            ],
+            "size_mm": [
+              11.999984741210938,
+              32.599998474121094,
+              11.999979734420776
+            ],
+            "triangles": 27994
+          },
+          "without_support": {
+            "layers": 60,
+            "layers_with_part_extrusion": 60,
+            "part_xy_extrusions": 5686,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 12.0,
+            "filament_cm3_including_support": 2.37,
+            "filament_g_including_support": 2.87,
+            "slicer_warnings": [
+              "Detected print stability issues: tip_tread.stl Floating bridge anchors, Low bed adhesion, Loose extrusions, Long bridging extrusions Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 72,
+            "layers_with_part_extrusion": 60,
+            "part_xy_extrusions": 5686,
+            "support_xy_extrusions": 2102,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 12.0,
+            "filament_cm3_including_support": 3.5,
+            "filament_g_including_support": 4.23,
+            "slicer_warnings": []
+          }
+        },
+        {
+          "native_face_down": "-Y",
+          "support_enabled": false,
+          "brim_mm": 3.0,
+          "bed_section_at_0.1mm_mm2": 79.78,
+          "bed_contact_fraction": 0.554,
+          "downward_overhang_projection_mm2": 36.67,
+          "mesh_transform": {
+            "assembly_to_print_R": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "translation_mm": [
+              8.599997520446777,
+              147.99998474121094,
+              16.299999237060547
+            ],
+            "size_mm": [
+              11.999979734420776,
+              11.999984741210938,
+              32.599998474121094
+            ],
+            "triangles": 27994
+          },
+          "without_support": {
+            "layers": 163,
+            "layers_with_part_extrusion": 163,
+            "part_xy_extrusions": 44158,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 32.6,
+            "filament_cm3_including_support": 2.63,
+            "filament_g_including_support": 3.18,
+            "slicer_warnings": [
+              "Detected print stability issues: tip_tread.stl Low bed adhesion Consider enabling supports. Also consider enabling brim."
+            ]
+          },
+          "selected_settings_slice": {
+            "layers": 163,
+            "layers_with_part_extrusion": 163,
+            "part_xy_extrusions": 44158,
+            "support_xy_extrusions": 0,
+            "first_layer_z_mm": 0.2,
+            "last_layer_z_mm": 32.6,
+            "filament_cm3_including_support": 2.66,
+            "filament_g_including_support": 3.22,
+            "slicer_warnings": []
+          }
+        }
+      ],
+      "native_manifest": {
+        "name": "tip_tread",
+        "material": "TPU",
+        "quantity": 1,
+        "finish": "graphite"
+      }
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "source": "All 8 transformed bounding-box corners of every CAD display mesh plus active arrow head and tail, on every encoded physical frame. Bounds relative to the physics viewport.",
+  "min_fraction_required": 0.05,
+  "presentation_summary_frames": 90,
+  "episodes": [
+    {
+      "direction": "front",
+      "frames": 127,
+      "cad_meshes": 14,
+      "fixed_camera_distance_m": 0.30665,
+      "force_arrow_frames": 19,
+      "first_and_last_arrow_physics_s": [
+        1.008333,
+        1.158333
+      ],
+      "minimum_fraction_left_right_top_bottom": [
+        0.22977,
+        0.28416,
+        0.1178,
+        0.17552
+      ]
+    },
+    {
+      "direction": "back",
+      "frames": 133,
+      "cad_meshes": 14,
+      "fixed_camera_distance_m": 0.30405,
+      "force_arrow_frames": 19,
+      "first_and_last_arrow_physics_s": [
+        1.008333,
+        1.158333
+      ],
+      "minimum_fraction_left_right_top_bottom": [
+        0.2577,
+        0.28397,
+        0.11891,
+        0.16117
+      ]
+    },
+    {
+      "direction": "left",
+      "frames": 174,
+      "cad_meshes": 14,
+      "fixed_camera_distance_m": 0.31681,
+      "force_arrow_frames": 19,
+      "first_and_last_arrow_physics_s": [
+        1.008333,
+        1.158333
+      ],
+      "minimum_fraction_left_right_top_bottom": [
+        0.29756,
+        0.25785,
+        0.12506,
+        0.1801
+      ]
+    },
+    {
+      "direction": "right",
+      "frames": 155,
+      "cad_meshes": 14,
+      "fixed_camera_distance_m": 0.31316,
+      "force_arrow_frames": 19,
+      "first_and_last_arrow_physics_s": [
+        1.008333,
+        1.158333
+      ],
+      "minimum_fraction_left_right_top_bottom": [
+        0.28536,
+        0.27062,
+        0.13015,
+        0.17889
+      ]
+    }
+  ]
+}

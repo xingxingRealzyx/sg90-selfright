@@ -1,0 +1,463 @@
+{
+  "slicer": "PrusaSlicer-2.9.7 based on Slic3r (with GUI support)",
+  "stl_units": "mm",
+  "parts": {
+    "base_shell": {
+      "pass": true,
+      "path": "base_shell.stl",
+      "quantity_per_robot": 1,
+      "material_for_test": "PETG",
+      "orientation": "open skirt on its lower rim",
+      "profile": {
+        "layer-height": ".20",
+        "first-layer-height": ".20",
+        "nozzle-diameter": ".40",
+        "filament-diameter": "1.75",
+        "filament-density": "1.27",
+        "temperature": "235",
+        "first-layer-temperature": "240",
+        "bed-temperature": "75",
+        "first-layer-bed-temperature": "80",
+        "perimeters": "3",
+        "top-solid-layers": "4",
+        "bottom-solid-layers": "4",
+        "fill-density": "15%",
+        "skirts": "0",
+        "brim-width": "0",
+        "perimeter-speed": "40",
+        "external-perimeter-speed": "30"
+      },
+      "mesh": {
+        "sha256": "9b996c009d543bbdbbfb9638408d615627116f37cdbdda4a135d0c0932d46083",
+        "triangles": 35270,
+        "components": 1,
+        "watertight": true,
+        "consistent_winding": true,
+        "nonmanifold_or_boundary_edges": 0,
+        "degenerate_triangles": 0,
+        "solid_volume_mm3": 8541.389,
+        "extents_mm": [
+          63.948,
+          64.169,
+          24.75
+        ],
+        "lowest_z_mm": 0.0,
+        "source_extents_mm": [
+          63.948177337646484,
+          64.1688003540039,
+          24.75
+        ],
+        "matches_design_within_0.15_mm": true
+      },
+      "slicing": {
+        "unsupported": {
+          "layers": 124,
+          "layers_with_part_extrusion": 124,
+          "part_xy_extrusions": 34211,
+          "support_xy_extrusions": 0,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 24.8,
+          "filament_cm3_including_support": 8.67,
+          "filament_g_including_support": 11.01,
+          "slicer_warnings": [
+            "Detected print stability issues: base_shell.stl Collapsing overhang Consider enabling supports."
+          ]
+        },
+        "auto_support": {
+          "layers": 152,
+          "layers_with_part_extrusion": 124,
+          "part_xy_extrusions": 34211,
+          "support_xy_extrusions": 11905,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 24.8,
+          "filament_cm3_including_support": 13.41,
+          "filament_g_including_support": 17.03,
+          "slicer_warnings": [],
+          "brim_width_mm": 0.0
+        }
+      }
+    },
+    "middle_shell": {
+      "pass": true,
+      "path": "middle_shell.stl",
+      "quantity_per_robot": 1,
+      "material_for_test": "PETG",
+      "orientation": "exterior +Y flat on bed",
+      "profile": {
+        "layer-height": ".20",
+        "first-layer-height": ".20",
+        "nozzle-diameter": ".40",
+        "filament-diameter": "1.75",
+        "filament-density": "1.27",
+        "temperature": "235",
+        "first-layer-temperature": "240",
+        "bed-temperature": "75",
+        "first-layer-bed-temperature": "80",
+        "perimeters": "3",
+        "top-solid-layers": "4",
+        "bottom-solid-layers": "4",
+        "fill-density": "15%",
+        "skirts": "0",
+        "brim-width": "0",
+        "perimeter-speed": "40",
+        "external-perimeter-speed": "30"
+      },
+      "mesh": {
+        "sha256": "bf330282d9ae95d57bbd3d60bed74d0d960b2dd05b01afa8c2be8cf3e38ba8f4",
+        "triangles": 23682,
+        "components": 1,
+        "watertight": true,
+        "consistent_winding": true,
+        "nonmanifold_or_boundary_edges": 0,
+        "degenerate_triangles": 0,
+        "solid_volume_mm3": 1515.833,
+        "extents_mm": [
+          24.763,
+          26.8,
+          8.4
+        ],
+        "lowest_z_mm": 0.0,
+        "source_extents_mm": [
+          24.762784004211426,
+          26.799999237060547,
+          8.399999618530273
+        ],
+        "matches_design_within_0.15_mm": true
+      },
+      "slicing": {
+        "unsupported": {
+          "layers": 42,
+          "layers_with_part_extrusion": 42,
+          "part_xy_extrusions": 8865,
+          "support_xy_extrusions": 0,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 8.4,
+          "filament_cm3_including_support": 1.36,
+          "filament_g_including_support": 1.72,
+          "slicer_warnings": []
+        }
+      }
+    },
+    "upper_shell": {
+      "pass": true,
+      "path": "upper_shell.stl",
+      "quantity_per_robot": 1,
+      "material_for_test": "PETG",
+      "orientation": "exterior +X flat on bed",
+      "profile": {
+        "layer-height": ".20",
+        "first-layer-height": ".20",
+        "nozzle-diameter": ".40",
+        "filament-diameter": "1.75",
+        "filament-density": "1.27",
+        "temperature": "235",
+        "first-layer-temperature": "240",
+        "bed-temperature": "75",
+        "first-layer-bed-temperature": "80",
+        "perimeters": "3",
+        "top-solid-layers": "4",
+        "bottom-solid-layers": "4",
+        "fill-density": "15%",
+        "skirts": "0",
+        "brim-width": "0",
+        "perimeter-speed": "40",
+        "external-perimeter-speed": "30"
+      },
+      "mesh": {
+        "sha256": "b555994af777c699482d05bc4ca097a9f029c8de1092b34f4a4cfeac33009d80",
+        "triangles": 27378,
+        "components": 1,
+        "watertight": true,
+        "consistent_winding": true,
+        "nonmanifold_or_boundary_edges": 0,
+        "degenerate_triangles": 0,
+        "solid_volume_mm3": 1693.47,
+        "extents_mm": [
+          29.0,
+          15.2,
+          8.0
+        ],
+        "lowest_z_mm": 0.0,
+        "source_extents_mm": [
+          29.0,
+          15.199999809265137,
+          8.0
+        ],
+        "matches_design_within_0.15_mm": true
+      },
+      "slicing": {
+        "unsupported": {
+          "layers": 40,
+          "layers_with_part_extrusion": 40,
+          "part_xy_extrusions": 6409,
+          "support_xy_extrusions": 0,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 8.0,
+          "filament_cm3_including_support": 1.57,
+          "filament_g_including_support": 2.0,
+          "slicer_warnings": []
+        }
+      }
+    },
+    "axis_bezel": {
+      "pass": true,
+      "path": "axis_bezel.stl",
+      "quantity_per_robot": 2,
+      "material_for_test": "PETG",
+      "orientation": "rear face flat on bed",
+      "profile": {
+        "layer-height": ".20",
+        "first-layer-height": ".20",
+        "nozzle-diameter": ".40",
+        "filament-diameter": "1.75",
+        "filament-density": "1.27",
+        "temperature": "235",
+        "first-layer-temperature": "240",
+        "bed-temperature": "75",
+        "first-layer-bed-temperature": "80",
+        "perimeters": "3",
+        "top-solid-layers": "4",
+        "bottom-solid-layers": "4",
+        "fill-density": "15%",
+        "skirts": "0",
+        "brim-width": "0",
+        "perimeter-speed": "40",
+        "external-perimeter-speed": "30"
+      },
+      "mesh": {
+        "sha256": "b0840fa60dd17cf5a6581cc6af3ea7488a8431fd1e6f10db3456e518c70db04d",
+        "triangles": 10010,
+        "components": 1,
+        "watertight": true,
+        "consistent_winding": true,
+        "nonmanifold_or_boundary_edges": 0,
+        "degenerate_triangles": 0,
+        "solid_volume_mm3": 379.863,
+        "extents_mm": [
+          12.5,
+          23.2,
+          2.65
+        ],
+        "lowest_z_mm": 0.0,
+        "source_extents_mm": [
+          12.499568939208984,
+          23.199996948242188,
+          2.6499996185302734
+        ],
+        "matches_design_within_0.15_mm": true
+      },
+      "slicing": {
+        "unsupported": {
+          "layers": 13,
+          "layers_with_part_extrusion": 13,
+          "part_xy_extrusions": 8182,
+          "support_xy_extrusions": 0,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 2.6,
+          "filament_cm3_including_support": 0.39,
+          "filament_g_including_support": 0.5,
+          "slicer_warnings": []
+        }
+      }
+    },
+    "tip/top-core": {
+      "pass": true,
+      "path": "tip/top-core.stl",
+      "quantity_per_robot": 1,
+      "material_for_test": "PETG",
+      "orientation": "outer +X rail face on bed",
+      "profile": {
+        "layer-height": ".20",
+        "first-layer-height": ".20",
+        "nozzle-diameter": ".40",
+        "filament-diameter": "1.75",
+        "filament-density": "1.27",
+        "temperature": "235",
+        "first-layer-temperature": "240",
+        "bed-temperature": "75",
+        "first-layer-bed-temperature": "80",
+        "perimeters": "3",
+        "top-solid-layers": "4",
+        "bottom-solid-layers": "4",
+        "fill-density": "15%",
+        "skirts": "0",
+        "brim-width": "0",
+        "perimeter-speed": "40",
+        "external-perimeter-speed": "30"
+      },
+      "mesh": {
+        "sha256": "5d6c4ca54b506d2ae94bfa659aa303d492629991be58bd1847527e1d1471db7b",
+        "triangles": 14804,
+        "components": 1,
+        "watertight": true,
+        "consistent_winding": true,
+        "nonmanifold_or_boundary_edges": 0,
+        "degenerate_triangles": 0,
+        "solid_volume_mm3": 4083.019,
+        "extents_mm": [
+          67.199,
+          26.6,
+          24.8
+        ],
+        "lowest_z_mm": 0.0,
+        "source_extents_mm": [
+          67.2,
+          26.6,
+          24.8
+        ],
+        "matches_design_within_0.15_mm": true
+      },
+      "slicing": {
+        "unsupported": {
+          "layers": 124,
+          "layers_with_part_extrusion": 124,
+          "part_xy_extrusions": 19261,
+          "support_xy_extrusions": 0,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 24.8,
+          "filament_cm3_including_support": 3.03,
+          "filament_g_including_support": 3.85,
+          "slicer_warnings": [
+            "Detected print stability issues: top-core.stl Low bed adhesion Consider enabling supports. Also consider enabling brim."
+          ]
+        },
+        "auto_support": {
+          "layers": 156,
+          "layers_with_part_extrusion": 124,
+          "part_xy_extrusions": 19261,
+          "support_xy_extrusions": 3458,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 24.8,
+          "filament_cm3_including_support": 4.33,
+          "filament_g_including_support": 5.49,
+          "slicer_warnings": [],
+          "brim_width_mm": 3.0
+        }
+      }
+    },
+    "tip/tip-cap": {
+      "pass": true,
+      "path": "tip/tip-cap.stl",
+      "quantity_per_robot": 2,
+      "material_for_test": "TPU",
+      "orientation": "closed flat end down",
+      "profile": {
+        "layer-height": ".20",
+        "first-layer-height": ".20",
+        "nozzle-diameter": ".40",
+        "filament-diameter": "1.75",
+        "filament-density": "1.21",
+        "temperature": "225",
+        "first-layer-temperature": "225",
+        "bed-temperature": "50",
+        "first-layer-bed-temperature": "50",
+        "perimeters": "3",
+        "top-solid-layers": "4",
+        "bottom-solid-layers": "4",
+        "fill-density": "15%",
+        "skirts": "0",
+        "brim-width": "0",
+        "perimeter-speed": "20",
+        "external-perimeter-speed": "16",
+        "infill-speed": "22"
+      },
+      "mesh": {
+        "sha256": "43ddfafae72836bdb5ee866ee5013d1b722f356423a947a018fa7a1d9fdf7c73",
+        "triangles": 14450,
+        "components": 1,
+        "watertight": true,
+        "consistent_winding": true,
+        "nonmanifold_or_boundary_edges": 0,
+        "degenerate_triangles": 0,
+        "solid_volume_mm3": 586.354,
+        "extents_mm": [
+          12.0,
+          12.0,
+          9.2
+        ],
+        "lowest_z_mm": 0.0,
+        "source_extents_mm": [
+          12.0,
+          12.0,
+          9.2
+        ],
+        "matches_design_within_0.15_mm": true
+      },
+      "slicing": {
+        "unsupported": {
+          "layers": 46,
+          "layers_with_part_extrusion": 46,
+          "part_xy_extrusions": 9091,
+          "support_xy_extrusions": 0,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 9.2,
+          "filament_cm3_including_support": 0.58,
+          "filament_g_including_support": 0.7,
+          "slicer_warnings": []
+        }
+      }
+    },
+    "servo/servo-cover": {
+      "pass": true,
+      "path": "servo/servo-cover.stl",
+      "quantity_per_robot": 2,
+      "material_for_test": "PETG",
+      "orientation": "closed back face on bed, open cavity facing up",
+      "profile": {
+        "layer-height": ".20",
+        "first-layer-height": ".20",
+        "nozzle-diameter": ".40",
+        "filament-diameter": "1.75",
+        "filament-density": "1.27",
+        "temperature": "235",
+        "first-layer-temperature": "240",
+        "bed-temperature": "75",
+        "first-layer-bed-temperature": "80",
+        "perimeters": "3",
+        "top-solid-layers": "4",
+        "bottom-solid-layers": "4",
+        "fill-density": "15%",
+        "skirts": "0",
+        "brim-width": "0",
+        "perimeter-speed": "40",
+        "external-perimeter-speed": "30"
+      },
+      "mesh": {
+        "sha256": "7c4be4ffb41c760e91df1058ebfb22235e7f3e7149feabe270adfe862a56e9c6",
+        "triangles": 25560,
+        "components": 1,
+        "watertight": true,
+        "consistent_winding": true,
+        "nonmanifold_or_boundary_edges": 0,
+        "degenerate_triangles": 0,
+        "solid_volume_mm3": 2693.374,
+        "extents_mm": [
+          17.315,
+          30.639,
+          17.78
+        ],
+        "lowest_z_mm": 0.0,
+        "source_extents_mm": [
+          17.3146,
+          30.6392,
+          17.78
+        ],
+        "matches_design_within_0.15_mm": true
+      },
+      "slicing": {
+        "unsupported": {
+          "layers": 89,
+          "layers_with_part_extrusion": 89,
+          "part_xy_extrusions": 13077,
+          "support_xy_extrusions": 0,
+          "first_layer_z_mm": 0.2,
+          "last_layer_z_mm": 17.8,
+          "filament_cm3_including_support": 2.55,
+          "filament_g_including_support": 3.24,
+          "slicer_warnings": []
+        }
+      }
+    }
+  },
+  "pass": true
+}

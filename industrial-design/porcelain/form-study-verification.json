@@ -1,0 +1,58 @@
+{
+  "slicer": "PrusaSlicer-2.9.7 based on Slic3r (with GUI support)",
+  "purpose": "1:1 static form study in a single filament",
+  "units": "mm",
+  "profile": {
+    "layer-height": ".20",
+    "first-layer-height": ".20",
+    "nozzle-diameter": ".40",
+    "filament-diameter": "1.75",
+    "filament-density": "1.27",
+    "temperature": "235",
+    "first-layer-temperature": "240",
+    "bed-temperature": "75",
+    "first-layer-bed-temperature": "80",
+    "perimeters": "3",
+    "top-solid-layers": "4",
+    "bottom-solid-layers": "4",
+    "fill-density": "10%",
+    "skirts": "0",
+    "brim-width": "3",
+    "perimeter-speed": "40",
+    "external-perimeter-speed": "30"
+  },
+  "auto_support": true,
+  "mesh": {
+    "sha256": "f6c38d39735946f9b0b59efc45106f0a451465cb7a1c0cfc1529df330f0222b7",
+    "triangles": 67752,
+    "components": 1,
+    "watertight": true,
+    "consistent_winding": true,
+    "nonmanifold_or_boundary_edges": 0,
+    "degenerate_triangles": 0,
+    "solid_volume_mm3": 71540.766,
+    "extents_mm": [
+      56.072,
+      56.072,
+      148.0
+    ],
+    "lowest_z_mm": 0.0,
+    "source_extents_mm": [
+      56.07,
+      56.07,
+      148
+    ],
+    "matches_design_within_0.15_mm": true
+  },
+  "toolpath": {
+    "layers": 970,
+    "layers_with_part_extrusion": 740,
+    "part_xy_extrusions": 180451,
+    "support_xy_extrusions": 51034,
+    "first_layer_z_mm": 0.2,
+    "last_layer_z_mm": 148.0,
+    "filament_cm3_including_support": 37.37,
+    "filament_g_including_support": 47.46,
+    "slicer_warnings": []
+  }
+}

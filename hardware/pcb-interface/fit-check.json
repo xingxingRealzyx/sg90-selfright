@@ -1,0 +1,136 @@
+{
+  "pass": true,
+  "sha256": "3f2f8a1a4f2630903117cf07b0d79eac21edbb7d007e71813803f1005371a487",
+  "units": "mm unless stated",
+  "source_closed_solids": 14,
+  "origin": "standing CAD: foot centre XY, floor Z=0; backside exit -Y",
+  "board": {
+    "width": 32,
+    "length": 26,
+    "corner_radius": 2,
+    "board_bottom_z": 4.5,
+    "board_top_z": 5.5,
+    "thickness": 1,
+    "backside_components": false,
+    "backside_copper_exposure_forbidden": true,
+    "steel_bbox": {
+      "max": [
+        22.5,
+        22.5,
+        4.000000000000001
+      ],
+      "min": [
+        -22.5,
+        -22.5,
+        1.9999999999999865
+      ]
+    },
+    "insulating_adhesive_nominal": 0.5
+  },
+  "tolerance_budget": {
+    "combined_xy_per_side": 0.5,
+    "combined_z_top": 0.5,
+    "steel_edge_xy_per_side": 0.2,
+    "note": "Cumulative envelope. Actual tolerances must stay within this total; pad compression, PCB and solder variation count."
+  },
+  "zones_centered_xy": [
+    {
+      "name": "outer",
+      "footprint": "32 x 26, R2",
+      "installed_height": 1.6,
+      "checked_top_z": 7.6
+    },
+    {
+      "name": "middle",
+      "footprint": "26 x 20, rectangular",
+      "installed_height": 1.8,
+      "checked_top_z": 7.8
+    },
+    {
+      "name": "central",
+      "footprint": "18 x 12, rectangular",
+      "installed_height": 4.5,
+      "checked_top_z": 10.5
+    }
+  ],
+  "zero_intersection_checks": {
+    "board_installed": [],
+    "adhesive_installed": [],
+    "board_sweep": [],
+    "outer_sweep": [],
+    "middle_sweep": [],
+    "central_sweep": [],
+    "lead_corridor": [],
+    "neck_corridor": [],
+    "steel_sweep": [],
+    "sole_sweep": []
+  },
+  "overheight_positive_controls": {
+    "outer_limit": [
+      {
+        "pair": [
+          "outer tier overheight",
+          "base"
+        ],
+        "volume_mm3": 8.592811
+      }
+    ],
+    "middle_limit": [
+      {
+        "pair": [
+          "middle tier overheight",
+          "base"
+        ],
+        "volume_mm3": 15.3
+      }
+    ],
+    "central_limit": [
+      {
+        "pair": [
+          "central tier overheight",
+          "base"
+        ],
+        "volume_mm3": 16.3492
+      }
+    ]
+  },
+  "steel_support": {
+    "top_z": 4,
+    "nominal_area_mm2": 828.5664,
+    "expanded_witness_area_mm2": 887.5664,
+    "witness_depth": 0.1,
+    "witness_intersection_mm3": 88.756637,
+    "top_face_area_mm2": 2011.3104,
+    "expanded_footprint_supported_fraction": 1.0
+  },
+  "routing": {
+    "rear_port_center_xz": [
+      0,
+      6
+    ],
+    "existing_nominal_dia": 3.8,
+    "external_bundle_dia_max": 2.5,
+    "checked_dia_including_routing_margin": 3.0,
+    "straight_corridor_y": [
+      -32,
+      -13
+    ],
+    "internal_servo_channel_reserved_xy": [
+      [
+        -1.4,
+        -10.8
+      ],
+      [
+        1.4,
+        -8.2
+      ]
+    ],
+    "internal_corridor_checked_z": [
+      5.5,
+      24.5
+    ],
+    "notes": "Lead bodies are ideal straight clearance gauges. Use loose wires and feed by hand; precrimped plug, solder wetting seating, strain relief, or bend radius are not verified."
+  },
+  "installation": "Remove four screws, sole and steel before fitting. Feed wires through ports first. Install PCB bonded to steel straight upward along +Z. Seat steel on four bosses, then refit sole and screws. Sweeps continuous through all heights; intentional seating contact permitted.",
+  "limits": "B-rep geometry only; no PCB stiffness, vibration/adhesion, electrical insulation, thermal limits or first-article tests."
+}

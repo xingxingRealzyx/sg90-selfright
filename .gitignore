@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+*.sc.bak
+.DS_Store

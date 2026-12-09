@@ -1,0 +1,152 @@
+{
+  "source": "MuJoCo native, using identical CAD collision meshes and mass properties to mjlab",
+  "selection_seed_start": 78120,
+  "trials_per_case": 4,
+  "rule": "Most successes over 8 source scenarios, then highest worst-case count, then latest PPO iteration.",
+  "candidates": [
+    {
+      "checkpoint": "runs/integrated/mjlab-cpu/actor_0032.npz",
+      "sha256": "1f85dcf3940ea590c20cab6e06bd731f04f6a0f02fe92edf882cd57d35926ba9",
+      "counts": {
+        "floor_front": 4,
+        "floor_back": 4,
+        "floor_left": 4,
+        "floor_right": 4,
+        "push_front": 4,
+        "push_back": 4,
+        "push_left": 4,
+        "push_right": 4
+      },
+      "worst_case": 4,
+      "total": 32
+    },
+    {
+      "checkpoint": "runs/integrated/mjlab-cpu/actor_0028.npz",
+      "sha256": "1b30abffacb77126c25646a4ad8592bc72e846ed433056f5a246684fadc6d0dc",
+      "counts": {
+        "floor_front": 4,
+        "floor_back": 4,
+        "floor_left": 4,
+        "floor_right": 4,
+        "push_front": 4,
+        "push_back": 4,
+        "push_left": 4,
+        "push_right": 4
+      },
+      "worst_case": 4,
+      "total": 32
+    },
+    {
+      "checkpoint": "runs/integrated/mjlab-cpu/actor_0024.npz",
+      "sha256": "f3bdbf71942547ca57d8be4ee8f5b60d4cbb285f6383d612712b125c5ff7177d",
+      "counts": {
+        "floor_front": 4,
+        "floor_back": 4,
+        "floor_left": 4,
+        "floor_right": 4,
+        "push_front": 4,
+        "push_back": 4,
+        "push_left": 4,
+        "push_right": 4
+      },
+      "worst_case": 4,
+      "total": 32
+    },
+    {
+      "checkpoint": "runs/integrated/mjlab-cpu/actor_0020.npz",
+      "sha256": "be6e2698528aa9fe629715204fdf8422fbb29d0bfc3337bf1eafb3a935bbe226",
+      "counts": {
+        "floor_front": 4,
+        "floor_back": 4,
+        "floor_left": 4,
+        "floor_right": 4,
+        "push_front": 4,
+        "push_back": 4,
+        "push_left": 4,
+        "push_right": 4
+      },
+      "worst_case": 4,
+      "total": 32
+    },
+    {
+      "checkpoint": "runs/integrated/mjlab-cpu/actor_0012.npz",
+      "sha256": "5bcb8a05e3cd4a6a0dd9e00ad58d0c599b6980e9ccfb1daaa2ed6e1c5fece6de",
+      "counts": {
+        "floor_front": 4,
+        "floor_back": 4,
+        "floor_left": 4,
+        "floor_right": 4,
+        "push_front": 4,
+        "push_back": 4,
+        "push_left": 4,
+        "push_right": 4
+      },
+      "worst_case": 4,
+      "total": 32
+    },
+    {
+      "checkpoint": "runs/integrated/mjlab-cpu/actor_0008.npz",
+      "sha256": "b1c7c791dd08893fbf234ba6d614bb40b5326f65f55a02be59f41ec81fc54b5e",
+      "counts": {
+        "floor_front": 4,
+        "floor_back": 4,
+        "floor_left": 4,
+        "floor_right": 4,
+        "push_front": 4,
+        "push_back": 4,
+        "push_left": 4,
+        "push_right": 4
+      },
+      "worst_case": 4,
+      "total": 32
+    },
+    {
+      "checkpoint": "runs/integrated/mjlab-cpu/actor_0004.npz",
+      "sha256": "b6207eaf5b3bc8ff02f59fa0fe825843f6c7edd7abd458df677f33342dac8164",
+      "counts": {
+        "floor_front": 4,
+        "floor_back": 4,
+        "floor_left": 4,
+        "floor_right": 4,
+        "push_front": 4,
+        "push_back": 4,
+        "push_left": 4,
+        "push_right": 4
+      },
+      "worst_case": 4,
+      "total": 32
+    },
+    {
+      "checkpoint": "runs/integrated/mjlab-cpu/actor_0001.npz",
+      "sha256": "a5b1808fadc6aafd759b7184bb3e505d07c1f8dc31644de58373f324e81cf233",
+      "counts": {
+        "floor_front": 4,
+        "floor_back": 4,
+        "floor_left": 4,
+        "floor_right": 4,
+        "push_front": 4,
+        "push_back": 4,
+        "push_left": 4,
+        "push_right": 4
+      },
+      "worst_case": 4,
+      "total": 32
+    },
+    {
+      "checkpoint": "runs/integrated/mjlab-cpu/actor_0016.npz",
+      "sha256": "69424fd2b24aab06f5115d08a46f0e13744c6e320cef682ed1ad98fd2d69a9d0",
+      "counts": {
+        "floor_front": 4,
+        "floor_back": 4,
+        "floor_left": 4,
+        "floor_right": 4,
+        "push_front": 4,
+        "push_back": 4,
+        "push_left": 4,
+        "push_right": 3
+      },
+      "worst_case": 3,
+      "total": 31
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "xml": "simulation/integrated/train.xml",
+  "mesh_digests": "runs/integrated/mjlab/training-input.sha256",
+  "original_policy": "runs/orthogonal/robust/actor_0010.npz",
+  "cloud_initial_policy": "runs/integrated/mjlab-cpu/actor_0032.npz",
+  "cloud_initial_sha256": "1f85dcf3940ea590c20cab6e06bd731f04f6a0f02fe92edf882cd57d35926ba9",
+  "frozen_gpu_policy": "runs/integrated/mjlab/actor_0048.npz",
+  "frozen_gpu_sha256": "e1ff2fc0a336d5f28aedd8bdb02f1efaac99e8ff968089d442182c30d6b06524",
+  "cpu_stage": {
+    "backend": "mjlab",
+    "device": "cpu",
+    "seed": 137,
+    "steps": 61440,
+    "updates": 384
+  },
+  "cloud_stage": {
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+    "backend": "mjlab",
+    "device": "cuda:0",
+    "seed": 713,
+    "steps": 294912,
+    "updates": 576,
+    "ppo_iterations": 48,
+    "optimizer_elapsed_seconds": 17.6
+  },
+  "selection": "results/integrated/source-gpu-selection.json"
+}

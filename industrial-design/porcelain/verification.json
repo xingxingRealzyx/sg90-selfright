@@ -1,0 +1,33 @@
+{
+  "subject": "external styling bodies only",
+  "model": "porcelain.sc",
+  "bodies_checked": 13,
+  "hip_axis": [
+    0,
+    1,
+    0
+  ],
+  "knee_local_axis": [
+    1,
+    0,
+    0
+  ],
+  "stations_z_mm": [
+    44,
+    94
+  ],
+  "checked_angles_deg": [
+    -80,
+    -35,
+    0,
+    35,
+    80
+  ],
+  "poses": 25,
+  "overlapping_pairs": 0,
+  "unchecked_pairs": 0,
+  "rendered_bent_pose_deg": [
+    35,
+    -35
+  ]
+}
